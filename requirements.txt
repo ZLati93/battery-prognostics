@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+joblib
+xgboost
+pydantic
+pytest
+pytest-asyncio
+streamlit==1.38.0
+plotly==5.24.1
+pydantic-settings

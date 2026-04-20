@@ -1,0 +1,955 @@
+2026-04-19 12:08:56,469 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:08:56,482 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:09:13,551 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:09:13,562 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:09:27,917 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:09:27,926 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:10:56,116 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:10:56,131 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:11:05,603 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:11:05,719 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:11:25,683 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:11:25,698 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:12:20,535 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:12:20,548 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:12:54,161 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:12:54,171 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:13:17,350 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:13:17,363 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:13:41,556 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:13:41,582 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:13:48,035 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:13:48,097 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:13:52,080 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:13:52,088 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:17:09,652 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:17:09,665 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:17:18,540 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:17:18,656 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:17:30,283 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:17:30,295 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:21:14,421 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:21:14,434 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:21:14,464 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:21:14,467 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:21:14,821 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:21:14,822 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:21:14,823 - ModelManager - INFO - Feature stats - mean: -2.0040, std: 3.3055, min: -10.4642, max: 1.6927
+2026-04-19 12:21:14,827 - ModelManager - INFO - Predictions - SOH: 1.00%, RUL: 0 cycles
+2026-04-19 12:22:09,557 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:22:10,062 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:22:10,964 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:22:10,968 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:22:11,206 - ModelManager - ERROR - Prediction failed: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- chT
+- chV
+- disT
+- disV
+
+2026-04-19 12:22:38,813 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:22:38,831 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:22:38,861 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:22:38,865 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:22:39,327 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:22:39,328 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:22:39,330 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 12:22:39,348 - ModelManager - INFO - Predictions - SOH: 1.00%, RUL: 0 cycles
+2026-04-19 12:25:20,512 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:25:20,535 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:25:20,579 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:25:20,583 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:25:28,715 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:25:28,788 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:25:28,951 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:25:28,956 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:25:41,193 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:25:41,203 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:25:41,276 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:25:41,303 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:25:42,390 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:25:42,390 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:25:42,391 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 12:25:42,396 - ModelManager - INFO - Predictions - SOH: 1.00%, RUL: 0 cycles
+2026-04-19 12:25:58,128 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:25:58,137 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:25:58,179 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:25:58,186 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:25:58,416 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:25:58,510 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:25:58,622 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:25:58,762 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:26:00,220 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:26:00,262 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:26:00,275 - ModelManager - INFO - Feature stats - mean: -1.5103, std: 3.2028, min: -10.4642, max: 1.6927
+2026-04-19 12:26:00,280 - ModelManager - INFO - Predictions - SOH: 1.00%, RUL: 0 cycles
+2026-04-19 12:26:01,450 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:26:01,467 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:26:01,503 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:26:01,506 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:26:02,675 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:26:02,677 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:26:02,678 - ModelManager - INFO - Feature stats - mean: -1.5103, std: 3.2028, min: -10.4642, max: 1.6927
+2026-04-19 12:26:02,682 - ModelManager - INFO - Predictions - SOH: 1.00%, RUL: 0 cycles
+2026-04-19 12:26:26,905 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:26:26,915 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:26:26,966 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:26:26,968 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:26:27,743 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:26:28,035 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:26:28,116 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:26:28,248 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:26:28,390 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:26:28,400 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:26:28,532 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:26:28,540 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:26:28,831 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:26:28,841 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:26:28,860 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:26:28,862 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:26:29,246 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:26:29,337 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:26:29,420 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:26:29,425 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:26:34,976 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:26:34,989 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:26:35,010 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:26:35,014 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:26:36,150 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:26:36,150 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:26:36,151 - ModelManager - INFO - Feature stats - mean: -0.8161, std: 3.5264, min: -10.4642, max: 4.2234
+2026-04-19 12:26:36,154 - ModelManager - INFO - Predictions - SOH: 1.00%, RUL: 0 cycles
+2026-04-19 12:38:00,713 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:38:00,730 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:38:00,754 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:38:00,763 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:38:13,918 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:38:13,968 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:38:14,132 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:38:14,223 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:39:38,286 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:39:38,361 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:39:38,362 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 12:39:38,368 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:39:38,370 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:39:39,431 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:39:39,432 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:39:39,433 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 12:39:39,437 - ModelManager - INFO - Predictions - SOH: 1.00%, RUL: 0 cycles
+2026-04-19 12:45:43,678 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:45:43,702 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:45:43,703 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 12:45:43,708 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:45:43,713 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:45:59,418 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:45:59,470 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:45:59,479 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 12:45:59,498 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:45:59,511 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:47:48,140 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:47:48,148 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:47:48,149 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 12:47:48,151 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:47:48,153 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:47:48,333 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:47:48,333 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:47:48,335 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 12:47:48,339 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 12:47:48,339 - ModelManager - INFO - Predictions - Scaled RUL: 0.0000, Real RUL: 0 cycles
+2026-04-19 12:48:07,201 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:48:07,212 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:48:07,212 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 12:48:07,214 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:48:07,216 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:48:07,395 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:48:07,395 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:48:07,396 - ModelManager - INFO - Feature stats - mean: -1.1215, std: 3.2039, min: -10.4642, max: 1.6927
+2026-04-19 12:48:07,400 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 12:48:07,400 - ModelManager - INFO - Predictions - Scaled RUL: 0.0000, Real RUL: 0 cycles
+2026-04-19 12:48:07,859 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:48:07,860 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:48:07,860 - ModelManager - INFO - Feature stats - mean: -1.4057, std: 3.2133, min: -10.4642, max: 1.6927
+2026-04-19 12:48:07,863 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 12:48:07,863 - ModelManager - INFO - Predictions - Scaled RUL: 0.0000, Real RUL: 0 cycles
+2026-04-19 12:48:56,284 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:48:56,292 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:48:56,293 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 12:48:56,295 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:48:56,298 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:49:16,238 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 12:49:16,250 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 12:49:16,250 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 12:49:16,253 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 12:49:16,256 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 12:49:17,250 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 12:49:17,250 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 12:49:17,251 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 12:49:17,254 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 12:49:17,255 - ModelManager - INFO - Predictions - Scaled RUL: 0.0000, Real RUL: 0 cycles
+2026-04-19 15:40:46,163 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 15:40:46,179 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 15:40:46,179 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 15:40:46,183 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 15:40:46,185 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 15:54:42,016 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 15:54:42,262 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 15:54:42,267 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 15:54:42,271 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 15:54:42,289 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 15:54:53,879 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 15:54:54,060 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 15:54:54,068 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 15:54:54,080 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 15:54:54,118 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 15:55:12,522 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 15:55:12,537 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 15:55:12,538 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 15:55:12,545 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 15:55:12,552 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 15:55:13,687 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 15:55:13,688 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 15:55:13,689 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 15:55:13,726 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 15:55:13,794 - ModelManager - INFO - Predictions - Scaled RUL: 141.0000, Real RUL: 30879 cycles
+2026-04-19 16:06:41,507 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:06:41,517 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:06:41,517 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:06:41,520 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:06:41,523 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:06:41,716 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:06:41,716 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:06:41,716 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 16:06:41,742 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:06:41,742 - ModelManager - INFO - Predictions - Scaled RUL: 141.0000, Real RUL: 30879 cycles
+2026-04-19 16:09:35,766 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:09:35,773 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:09:35,774 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:09:35,776 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:09:35,778 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:09:36,114 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:09:36,115 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:09:36,115 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 16:09:36,117 - ModelManager - ERROR - Prediction failed: Feature shape mismatch, expected: 7, got 11
+2026-04-19 16:11:17,786 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:11:17,792 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:11:17,792 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:11:17,794 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:11:17,798 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:11:17,973 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:11:17,973 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:11:17,973 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 16:11:17,976 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:11:17,977 - ModelManager - INFO - Predictions - RUL (real cycles): 0
+2026-04-19 16:19:16,475 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:19:16,482 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:19:16,484 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:19:16,486 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:19:16,488 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:19:16,692 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:19:16,692 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:19:16,692 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 16:19:16,695 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:19:16,695 - ModelManager - INFO - Predictions - RUL (real cycles): 141
+2026-04-19 16:25:18,599 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:25:18,606 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:25:18,607 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:25:18,609 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:25:18,617 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:25:19,899 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:25:19,899 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:25:19,900 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 16:25:19,903 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:25:19,904 - ModelManager - INFO - Predictions - RUL (real cycles): 141
+2026-04-19 16:25:21,616 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:25:21,622 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:25:21,623 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:25:21,630 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:25:21,634 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:25:22,485 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:25:22,885 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:25:22,904 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:25:23,069 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:25:23,072 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:25:23,588 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:25:23,721 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:25:23,731 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:25:23,749 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:25:23,765 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:25:24,781 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:25:24,801 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:25:24,802 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:25:24,816 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:25:24,827 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:25:26,010 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:25:26,010 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:25:26,011 - ModelManager - INFO - Feature stats - mean: -1.3724, std: 3.2262, min: -10.4642, max: 1.6927
+2026-04-19 16:25:26,014 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:25:26,014 - ModelManager - INFO - Predictions - RUL (real cycles): 145
+2026-04-19 16:25:34,690 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:25:34,703 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:25:34,704 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:25:34,708 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:25:34,710 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:25:36,319 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:25:36,320 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:25:36,321 - ModelManager - INFO - Feature stats - mean: -1.3724, std: 3.2262, min: -10.4642, max: 1.6927
+2026-04-19 16:25:36,325 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:25:36,325 - ModelManager - INFO - Predictions - RUL (real cycles): 145
+2026-04-19 16:25:48,094 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:25:48,108 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:25:48,108 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:25:48,110 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:25:48,113 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:25:49,479 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:25:49,523 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:25:49,525 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:25:49,579 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:25:49,595 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:25:50,807 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:25:50,807 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:25:50,808 - ModelManager - INFO - Feature stats - mean: -1.5103, std: 3.2028, min: -10.4642, max: 1.6927
+2026-04-19 16:25:50,812 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:25:50,812 - ModelManager - INFO - Predictions - RUL (real cycles): 241
+2026-04-19 16:26:02,778 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:26:02,792 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:26:02,793 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:26:02,796 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:26:02,799 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:26:03,444 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:26:03,562 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:26:03,610 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:26:03,614 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:26:03,628 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:26:05,092 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:26:05,093 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:26:05,094 - ModelManager - INFO - Feature stats - mean: -1.2244, std: 3.3155, min: -10.4642, max: 1.6927
+2026-04-19 16:26:05,100 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:26:05,100 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 16:26:13,824 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:26:13,838 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:26:13,839 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:26:13,845 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:26:13,851 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:26:14,979 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:26:14,995 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:26:14,995 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:26:14,998 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:26:15,003 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:26:16,186 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:26:16,186 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:26:16,187 - ModelManager - INFO - Feature stats - mean: -1.1525, std: 3.3815, min: -10.4642, max: 2.2802
+2026-04-19 16:26:16,194 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:26:16,194 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 16:26:24,844 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:26:24,903 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:26:24,922 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:26:24,930 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:26:24,947 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:26:28,455 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:26:28,471 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:26:28,472 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:26:28,474 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:26:28,477 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:26:29,488 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:26:29,490 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:26:29,492 - ModelManager - INFO - Feature stats - mean: -0.3621, std: 4.8070, min: -10.4642, max: 10.9742
+2026-04-19 16:26:29,501 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:26:29,503 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 16:32:14,949 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:32:14,968 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:32:14,991 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:32:14,996 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:32:15,000 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:33:10,961 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:33:10,974 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:33:10,974 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:33:10,977 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:33:10,979 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:33:31,261 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:33:31,270 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:33:31,271 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:33:31,275 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:33:31,278 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:33:32,139 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:33:32,139 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:33:32,140 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 16:33:32,143 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:33:32,143 - ModelManager - INFO - Predictions - RUL (real cycles): 141
+2026-04-19 16:33:46,166 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:33:46,176 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:33:46,177 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:33:46,179 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:33:46,182 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:33:46,422 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:33:46,434 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:33:46,441 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:33:46,448 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:33:46,451 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:33:47,722 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:33:47,723 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:33:47,723 - ModelManager - INFO - Feature stats - mean: -1.2244, std: 3.3155, min: -10.4642, max: 1.6927
+2026-04-19 16:33:47,727 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:33:47,727 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 16:33:51,084 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:33:51,092 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:33:51,093 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:33:51,095 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:33:51,099 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:33:52,062 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:33:52,063 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:33:52,069 - ModelManager - INFO - Feature stats - mean: -1.2244, std: 3.3155, min: -10.4642, max: 1.6927
+2026-04-19 16:33:52,074 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:33:52,074 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 16:33:57,590 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:33:57,602 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:33:57,602 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:33:57,606 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:33:57,609 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:34:00,277 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:34:00,289 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:34:00,290 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:34:00,295 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:34:00,298 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:34:01,129 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:34:01,129 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:34:01,131 - ModelManager - INFO - Feature stats - mean: -0.3621, std: 4.8070, min: -10.4642, max: 10.9742
+2026-04-19 16:34:01,134 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:34:01,135 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 16:34:08,348 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:34:08,359 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:34:08,360 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:34:08,363 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:34:08,368 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:34:08,569 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:34:08,588 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:34:08,590 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:34:08,599 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:34:08,612 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:34:09,613 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:34:09,613 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:34:09,616 - ModelManager - INFO - Feature stats - mean: -1.5103, std: 3.2028, min: -10.4642, max: 1.6927
+2026-04-19 16:34:09,620 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:34:09,620 - ModelManager - INFO - Predictions - RUL (real cycles): 241
+2026-04-19 16:34:28,026 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:34:28,037 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:34:28,037 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:34:28,040 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:34:28,042 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:34:30,508 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:34:30,520 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:34:30,520 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:34:30,524 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:34:30,527 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:34:31,318 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:34:31,319 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:34:31,319 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 16:34:31,322 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:34:31,323 - ModelManager - INFO - Predictions - RUL (real cycles): 141
+2026-04-19 16:34:51,403 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:34:51,415 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:34:51,415 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:34:51,418 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:34:51,421 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:34:51,677 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:34:51,869 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:34:51,946 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:34:51,967 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:34:51,983 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:34:52,846 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:34:52,847 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:34:52,847 - ModelManager - INFO - Feature stats - mean: -1.5103, std: 3.2028, min: -10.4642, max: 1.6927
+2026-04-19 16:34:52,850 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:34:52,851 - ModelManager - INFO - Predictions - RUL (real cycles): 241
+2026-04-19 16:34:54,219 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:34:54,230 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:34:54,230 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:34:54,233 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:34:54,235 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:34:55,058 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 16:34:55,059 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 16:34:55,059 - ModelManager - INFO - Feature stats - mean: -1.5103, std: 3.2028, min: -10.4642, max: 1.6927
+2026-04-19 16:34:55,062 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 16:34:55,063 - ModelManager - INFO - Predictions - RUL (real cycles): 241
+2026-04-19 16:36:53,800 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:36:53,808 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:36:53,809 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:36:53,812 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:36:53,815 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:37:01,901 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:37:01,926 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:37:01,926 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:37:01,928 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:37:01,930 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 16:44:30,433 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 16:44:30,447 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 16:44:30,448 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 16:44:30,450 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 16:44:30,456 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 17:13:39,499 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 17:13:39,575 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 17:13:39,575 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 17:13:39,580 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 17:13:39,583 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 17:13:55,658 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 17:13:55,668 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 17:13:55,668 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 17:13:55,674 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 17:13:55,677 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 17:14:11,528 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 17:14:11,541 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 17:14:11,543 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 17:14:11,546 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 17:14:11,584 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 17:14:27,876 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 17:14:27,890 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 17:14:27,890 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 17:14:27,893 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 17:14:27,895 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 17:14:29,016 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 17:14:29,017 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 17:14:29,017 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 17:14:29,022 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 17:14:29,022 - ModelManager - INFO - Predictions - RUL (real cycles): 141
+2026-04-19 17:14:41,300 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 17:14:41,308 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 17:14:41,309 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 17:14:41,313 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 17:14:41,317 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 17:14:45,087 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 17:14:45,098 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 17:14:45,098 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 17:14:45,104 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 17:14:45,106 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 17:14:45,864 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 17:14:45,864 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 17:15:51,353 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 17:15:51,363 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 17:15:51,364 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 17:15:51,367 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 17:15:51,370 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 17:15:51,624 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 17:15:51,652 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 17:15:51,654 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 17:15:51,661 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 17:15:51,672 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 17:15:52,879 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 17:15:52,880 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 17:15:52,882 - ModelManager - INFO - Feature stats - mean: -1.5074, std: 3.2027, min: -10.4642, max: 1.6927
+2026-04-19 17:15:52,885 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 17:15:52,886 - ModelManager - INFO - Predictions - RUL (real cycles): 238
+2026-04-19 18:27:12,387 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:12,560 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:12,560 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:12,562 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:12,567 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:14,666 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:14,672 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:14,673 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:14,675 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:14,687 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:26,610 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:26,626 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:26,626 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:26,641 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:26,669 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:38,797 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:38,811 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:38,812 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:38,816 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:38,830 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:39,885 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 18:27:39,886 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 18:27:39,893 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 18:27:39,948 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 18:27:39,949 - ModelManager - INFO - Predictions - RUL (real cycles): 141
+2026-04-19 18:27:42,714 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:42,724 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:42,724 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:42,727 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:42,730 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:43,291 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:43,307 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:43,325 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:43,328 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:43,331 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:43,699 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:44,024 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:44,175 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:44,331 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:44,447 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:44,597 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:44,624 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:44,626 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:44,630 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:44,644 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:44,873 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:44,881 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:44,882 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:44,889 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:44,894 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:45,245 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:45,327 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:45,329 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:45,438 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:45,458 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:47,169 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:47,177 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:47,178 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:47,180 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:47,185 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:27:48,152 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 18:27:48,153 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 18:27:48,154 - ModelManager - INFO - Feature stats - mean: -1.3810, std: 3.2230, min: -10.4642, max: 1.6927
+2026-04-19 18:27:48,160 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 18:27:48,160 - ModelManager - INFO - Predictions - RUL (real cycles): 151
+2026-04-19 18:27:57,526 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:27:57,536 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:27:57,536 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:27:57,542 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:27:57,545 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:28:02,248 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:28:02,266 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:28:02,267 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:28:02,270 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:28:02,272 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:28:03,260 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 18:28:03,261 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 18:28:03,261 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 18:28:03,264 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 18:28:03,265 - ModelManager - INFO - Predictions - RUL (real cycles): 141
+2026-04-19 18:34:29,745 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:34:29,754 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:34:29,754 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:34:29,762 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:34:29,766 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:34:41,633 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:34:41,842 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:34:41,842 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:34:41,849 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:34:41,853 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:05,479 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:05,488 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:05,491 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:05,495 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:05,498 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:06,391 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 18:35:06,391 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 18:35:06,392 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 18:35:06,396 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 18:35:06,396 - ModelManager - INFO - Predictions - RUL (real cycles): 141
+2026-04-19 18:35:09,195 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:09,202 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:09,204 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:09,206 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:09,208 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:09,414 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:09,432 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:09,433 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:09,442 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:09,445 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:10,098 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:10,109 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:10,164 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:10,174 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:10,190 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:10,208 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:10,211 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:10,225 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:10,383 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:10,397 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:10,412 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:10,732 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:10,740 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:10,740 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:10,742 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:10,745 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:10,888 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:10,890 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:10,892 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:10,895 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:11,146 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:11,179 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:11,181 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:11,192 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:11,203 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:12,303 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 18:35:12,303 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 18:35:12,304 - ModelManager - INFO - Feature stats - mean: -1.3781, std: 3.2240, min: -10.4642, max: 1.6927
+2026-04-19 18:35:12,307 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 18:35:12,307 - ModelManager - INFO - Predictions - RUL (real cycles): 149
+2026-04-19 18:35:13,391 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:13,403 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:13,404 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:13,407 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:13,409 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:14,100 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 18:35:14,101 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 18:35:14,102 - ModelManager - INFO - Feature stats - mean: -1.3781, std: 3.2240, min: -10.4642, max: 1.6927
+2026-04-19 18:35:14,105 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 18:35:14,106 - ModelManager - INFO - Predictions - RUL (real cycles): 149
+2026-04-19 18:35:26,472 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:26,479 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:26,479 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:26,481 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:26,483 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:27,722 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:27,741 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:27,741 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:27,743 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:27,745 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:28,574 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 18:35:28,574 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 18:35:28,575 - ModelManager - INFO - Feature stats - mean: -1.2244, std: 3.3155, min: -10.4642, max: 1.6927
+2026-04-19 18:35:28,578 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 18:35:28,579 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 18:35:30,660 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:30,686 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:30,689 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:30,693 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:30,708 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:31,516 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:31,580 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 18:35:31,584 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 18:35:31,585 - ModelManager - INFO - Feature stats - mean: -1.2244, std: 3.3155, min: -10.4642, max: 1.6927
+2026-04-19 18:35:31,590 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:31,590 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 18:35:31,590 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:31,591 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 18:35:31,722 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:31,724 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:31,961 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:31,972 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:31,973 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:31,975 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:31,978 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:32,419 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:32,428 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:32,429 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:32,436 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:32,438 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:32,702 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:32,711 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:32,715 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:32,719 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:32,721 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:33,075 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 18:35:33,086 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 18:35:33,087 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 18:35:33,089 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 18:35:33,091 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 18:35:33,824 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 18:35:33,824 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 18:35:33,825 - ModelManager - INFO - Feature stats - mean: -1.2244, std: 3.3155, min: -10.4642, max: 1.6927
+2026-04-19 18:35:33,828 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 18:35:33,828 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 20:39:17,743 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 20:39:17,815 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 20:39:17,827 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 20:39:17,849 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 20:39:17,857 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 20:39:43,386 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 20:39:43,512 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 20:39:43,543 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 20:39:43,558 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 20:39:43,560 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 20:40:00,387 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 20:40:00,417 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 20:40:00,418 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 20:40:00,420 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 20:40:00,423 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 20:40:02,344 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 20:40:02,345 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 20:40:02,346 - ModelManager - INFO - Feature stats - mean: -1.3681, std: 3.2278, min: -10.4642, max: 1.6927
+2026-04-19 20:40:02,526 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 20:40:02,526 - ModelManager - INFO - Predictions - RUL (real cycles): 141
+2026-04-19 20:42:39,053 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 20:42:39,209 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 20:42:39,269 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 20:42:39,293 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 20:42:39,297 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 20:42:39,822 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 20:42:39,863 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 20:42:39,869 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 20:42:39,880 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 20:42:39,885 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 20:42:45,247 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 20:42:45,273 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 20:42:45,273 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 20:42:45,277 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 20:42:45,287 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 20:42:45,783 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 20:42:45,848 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 20:42:45,854 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 20:42:45,857 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 20:42:45,861 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 20:42:47,019 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 11)
+2026-04-19 20:42:47,020 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_soh_degradation_rate', 'feat_soh_trend', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_delta_t', 'feat_capacity_ratio', 'feat_capacity_fade', 'feat_rul_rate']
+2026-04-19 20:42:47,021 - ModelManager - INFO - Feature stats - mean: -1.2244, std: 3.3155, min: -10.4642, max: 1.6927
+2026-04-19 20:42:47,027 - ModelManager - INFO - Predictions - Scaled SOH: 1.0000, Real SOH: 99.3%
+2026-04-19 20:42:47,028 - ModelManager - INFO - Predictions - RUL (real cycles): 90
+2026-04-19 21:05:16,336 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 21:05:16,400 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 21:05:16,402 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 21:05:16,410 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 21:05:16,412 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 21:05:40,072 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 21:05:40,092 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 21:05:40,093 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 21:05:40,097 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 21:05:40,106 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 21:05:55,479 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 21:05:55,493 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 21:05:55,493 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 21:05:55,499 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 21:05:55,504 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 21:05:56,441 - ModelManager - ERROR - Prediction failed: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- RUL
+- SOH
+
+2026-04-19 23:44:51,992 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 23:44:52,035 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 23:44:52,036 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 23:44:52,040 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 23:44:52,048 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 23:45:02,248 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 23:45:02,367 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 23:45:02,387 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 23:45:02,399 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 23:45:02,404 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 23:45:19,597 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-19 23:45:19,631 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-19 23:45:19,632 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-19 23:45:19,637 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-19 23:45:19,641 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-19 23:45:20,383 - ModelManager - ERROR - Prediction failed: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- RUL
+- SOH
+
+2026-04-20 00:05:58,355 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 00:05:58,510 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 00:05:58,525 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 00:05:58,529 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 00:05:58,543 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 00:06:16,682 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 00:06:16,947 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 00:06:16,948 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 00:06:16,950 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 00:06:16,958 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 00:06:26,804 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 00:06:27,361 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 00:06:27,449 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 00:06:27,640 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 00:06:27,709 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 00:06:30,939 - ModelManager - ERROR - Prediction failed: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- RUL
+- SOH
+
+2026-04-20 00:43:46,138 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 00:43:46,153 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 00:43:46,153 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 00:43:46,157 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 00:43:46,159 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 00:43:59,288 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 00:43:59,363 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 00:43:59,363 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 00:43:59,367 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 00:43:59,369 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 00:44:12,772 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 00:44:12,839 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 00:44:12,867 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 00:44:12,907 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 00:44:12,918 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 00:44:13,740 - ModelManager - ERROR - Prediction failed: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- RUL
+- SOH
+
+2026-04-20 01:02:37,450 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:02:37,465 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:02:37,466 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:02:37,468 - ModelManager - WARNING - DataCleaner not found at models\data_cleaner.joblib
+2026-04-20 01:02:51,480 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:02:51,510 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:02:51,513 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:02:51,516 - ModelManager - WARNING - DataCleaner not found at models\data_cleaner.joblib
+2026-04-20 01:03:01,711 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:03:01,744 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:03:01,745 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:03:01,746 - ModelManager - WARNING - DataCleaner not found at models\data_cleaner.joblib
+2026-04-20 01:07:06,830 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:07:06,909 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:07:06,909 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:07:06,911 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:07:06,913 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:07:40,287 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:07:40,299 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:07:40,307 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:07:40,318 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:07:40,325 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:07:48,922 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:07:48,965 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:07:48,982 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:07:48,998 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:07:49,009 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:08:08,554 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:08:08,576 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:08:08,578 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:08:08,582 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:08:08,585 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:08:09,415 - ModelManager - ERROR - Prediction failed: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- temperature
+- voltage
+Feature names seen at fit time, yet now missing:
+- chI
+- chT
+- chV
+- disI
+- disT
+- ...
+
+2026-04-20 01:12:44,695 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:12:44,704 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:12:44,705 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:12:44,707 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:12:44,708 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:12:44,850 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 12)
+2026-04-20 01:12:44,850 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_cycle_delta', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_voltage_trend', 'feat_temperature_avg', 'feat_delta_t', 'feat_temperature_trend', 'feat_capacity_ratio', 'feat_capacity_fade']
+2026-04-20 01:12:44,850 - ModelManager - INFO - Feature stats - mean: -2.3168, std: 3.2936, min: -8.8412, max: 1.6738
+2026-04-20 01:12:44,866 - ModelManager - INFO - Predictions - SOH: 99.3461%, RUL: 209 cycles
+2026-04-20 01:13:40,368 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:13:40,377 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:13:40,378 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:13:40,381 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:13:40,384 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:13:51,362 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:13:51,458 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:13:51,459 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:13:51,463 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:13:51,465 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:14:02,109 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:14:02,117 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:14:02,118 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:14:02,121 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:14:02,123 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:14:02,800 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 12)
+2026-04-20 01:14:02,801 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_cycle_delta', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_voltage_trend', 'feat_temperature_avg', 'feat_delta_t', 'feat_temperature_trend', 'feat_capacity_ratio', 'feat_capacity_fade']
+2026-04-20 01:14:02,801 - ModelManager - INFO - Feature stats - mean: -2.1351, std: 2.9651, min: -7.8539, max: 1.6738
+2026-04-20 01:14:02,827 - ModelManager - INFO - Predictions - SOH: 99.3461%, RUL: 209 cycles
+2026-04-20 01:14:20,141 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:14:20,183 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:14:20,189 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:14:20,197 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:14:20,202 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:14:22,562 - ModelManager - INFO - SOH model loaded from models\soh_model.joblib
+2026-04-20 01:14:22,570 - ModelManager - INFO - RUL model loaded from models\rul_model.joblib
+2026-04-20 01:14:22,571 - ModelManager - INFO - Both SOH and RUL models loaded successfully
+2026-04-20 01:14:22,574 - ModelManager - INFO - DataCleaner loaded from models\data_cleaner.joblib
+2026-04-20 01:14:22,576 - ModelManager - INFO - FeatureEngineer loaded from models\feature_engineer.joblib
+2026-04-20 01:14:23,089 - ModelManager - INFO - Input shape: (1, 10), Features shape: (1, 12)
+2026-04-20 01:14:23,090 - ModelManager - INFO - Feature columns: ['feat_cycle_trend', 'feat_cycle_lag', 'feat_cycle_delta', 'feat_voltage_avg', 'feat_voltage_std', 'feat_delta_v', 'feat_voltage_trend', 'feat_temperature_avg', 'feat_delta_t', 'feat_temperature_trend', 'feat_capacity_ratio', 'feat_capacity_fade']
+2026-04-20 01:14:23,090 - ModelManager - INFO - Feature stats - mean: -2.0060, std: 3.0783, min: -7.8539, max: 1.6738
+2026-04-20 01:14:23,117 - ModelManager - INFO - Predictions - SOH: 99.3788%, RUL: 204 cycles

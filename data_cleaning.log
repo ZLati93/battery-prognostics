@@ -1,0 +1,24 @@
+2026-04-18 22:50:19,201 - data_cleaner.2197186345824 - INFO - DataCleaner initialized: impute=mean, outlier_thresh=3.0, log_file=data_cleaning.log
+2026-04-18 22:50:19,202 - data_cleaner.2197186345824 - INFO - ==================================================
+2026-04-18 22:50:19,202 - data_cleaner.2197186345824 - INFO - Starting full DataCleaner pipeline
+2026-04-18 22:50:19,208 - data_cleaner.2197186345824 - INFO - Missing values: 0.00% total. Shape: (220, 3)
+2026-04-18 22:50:19,214 - data_cleaner.2197186345824 - INFO - After handle_missing (mean): Shape (220, 3)
+2026-04-18 22:50:19,231 - data_cleaner.2197186345824 - INFO - Removing outliers (z > 3.0) on cols: ['cycle', 'SOH', 'RUL']. Shape: (220, 3)
+2026-04-18 22:50:19,239 - data_cleaner.2197186345824 - INFO - After remove_outliers: 0.00% rows removed. Shape: (220, 3)
+2026-04-18 22:50:19,241 - data_cleaner.2197186345824 - INFO - Normalizing cols: ['cycle', 'SOH', 'RUL']. Shape: (220, 3)
+2026-04-18 22:50:19,248 - data_cleaner.2197186345824 - INFO - MinMaxScaler range: 0-[0.00456621 0.01838272 0.00456621] (min=[-0.00456621 -0.82562478  0.        ], feature_range=(0, 1))
+2026-04-18 22:50:19,249 - data_cleaner.2197186345824 - INFO - After normalize: Shape (220, 3)
+2026-04-18 22:50:19,250 - data_cleaner.2197186345824 - INFO - Pipeline complete
+2026-04-18 22:50:19,250 - data_cleaner.2197186345824 - INFO - ==================================================
+2026-04-18 23:05:37,575 - data_cleaner.2638322858848 - INFO - DataCleaner initialized: impute=mean, outlier_thresh=3.0, log_file=data_cleaning.log
+2026-04-18 23:05:37,576 - data_cleaner.2638322858848 - INFO - ==================================================
+2026-04-18 23:05:37,576 - data_cleaner.2638322858848 - INFO - Starting full DataCleaner pipeline
+2026-04-18 23:05:37,577 - data_cleaner.2638322858848 - INFO - Missing values: 0.00% total. Shape: (220, 6)
+2026-04-18 23:05:37,585 - data_cleaner.2638322858848 - INFO - After handle_missing (mean): Shape (220, 6)
+2026-04-18 23:05:37,586 - data_cleaner.2638322858848 - INFO - Removing outliers (z > 3.0) on cols: ['cycle', 'SOH', 'RUL', 'voltage', 'temperature', 'BCt']. Shape: (220, 6)
+2026-04-18 23:05:37,594 - data_cleaner.2638322858848 - INFO - After remove_outliers: 0.45% rows removed. Shape: (219, 6)
+2026-04-18 23:05:37,595 - data_cleaner.2638322858848 - INFO - Normalizing cols: ['cycle', 'SOH', 'RUL', 'voltage', 'temperature', 'BCt']. Shape: (219, 6)
+2026-04-18 23:05:37,618 - data_cleaner.2638322858848 - INFO - MinMaxScaler range: 0-[0.00456621 0.01838272 0.00456621 1.23580297 0.15817794 0.91913618] (min=[-0.00456621 -0.82562478  0.         -4.21420869 -4.2802719  -0.82562478], feature_range=(0, 1))
+2026-04-18 23:05:37,619 - data_cleaner.2638322858848 - INFO - After normalize: Shape (219, 6)
+2026-04-18 23:05:37,619 - data_cleaner.2638322858848 - INFO - Pipeline complete
+2026-04-18 23:05:37,619 - data_cleaner.2638322858848 - INFO - ==================================================

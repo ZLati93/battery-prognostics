@@ -1,0 +1,338 @@
+2026-04-19 00:44:38,951 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B0005']
+2026-04-19 00:44:38,951 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 00:45:03,859 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B0005']
+2026-04-19 00:45:03,860 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 09:31:31,721 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B0005']
+2026-04-19 09:31:31,724 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 09:32:19,663 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B0005']
+2026-04-19 09:32:19,669 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 09:32:54,056 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B0005']
+2026-04-19 09:32:54,058 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 09:52:04,812 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B0005']
+2026-04-19 09:52:04,816 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 09:53:16,268 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 09:53:16,272 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 09:53:16,285 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 09:53:16,285 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 09:53:16,690 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 09:53:16,707 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 09:53:16,712 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:09:39,926 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:09:39,930 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:09:39,942 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:09:39,943 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:09:40,097 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:09:40,112 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:09:40,115 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:11:59,860 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:11:59,865 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:11:59,898 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:11:59,899 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:12:00,379 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:12:00,422 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:12:00,522 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:12:28,766 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:12:28,768 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:12:28,778 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:12:28,778 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:12:28,939 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:12:28,946 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:12:28,964 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:12:29,877 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 10:12:29,903 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 10:12:29,903 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 10:12:30,583 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 10:12:30,589 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:12:30,598 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 10:12:30,947 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1987, test_r2=-9.9983
+2026-04-19 10:12:30,965 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 10:12:30,965 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 10:12:31,331 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 10:12:31,337 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:12:31,369 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 10:12:33,931 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 10:12:33,945 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 10:12:33,946 - ModelTrainer - INFO - All training complete.
+2026-04-19 10:12:48,234 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:12:48,238 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:12:48,249 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:12:48,250 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:12:48,383 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:12:48,386 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:12:48,390 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:12:48,683 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 10:12:48,690 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 10:12:48,690 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 10:12:48,867 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 10:12:48,870 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:12:48,873 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 10:12:49,118 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1987, test_r2=-9.9983
+2026-04-19 10:12:49,131 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 10:12:49,131 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 10:12:50,171 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 10:12:50,177 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:12:50,182 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 10:12:50,368 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 10:12:50,376 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 10:12:50,377 - ModelTrainer - INFO - All training complete.
+2026-04-19 10:13:36,877 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:13:36,881 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:13:36,890 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:13:36,891 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:13:37,042 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:13:37,048 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:13:37,053 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:13:37,172 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 10:13:37,181 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 10:13:37,181 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 10:13:37,361 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 10:13:37,367 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:13:37,373 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 10:13:37,523 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1987, test_r2=-9.9983
+2026-04-19 10:13:37,532 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 10:13:37,532 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 10:13:37,685 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 10:13:37,687 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:13:37,692 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 10:13:37,853 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 10:13:37,861 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 10:13:37,862 - ModelTrainer - INFO - All training complete.
+2026-04-19 10:15:21,577 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:15:21,581 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:15:21,590 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:15:21,590 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:15:21,730 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:15:21,735 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:15:21,739 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:15:21,863 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 10:15:21,871 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 10:15:21,871 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 10:15:22,062 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 10:15:22,066 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:15:22,070 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 10:15:22,194 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1987, test_r2=-9.9983
+2026-04-19 10:15:22,201 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 10:15:22,202 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 10:15:22,375 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 10:15:22,377 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:15:22,383 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 10:15:22,506 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 10:15:22,514 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 10:15:22,515 - ModelTrainer - INFO - All training complete.
+2026-04-19 10:19:15,801 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:19:45,547 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:19:45,549 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:19:45,561 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:19:45,561 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:19:45,674 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:19:45,779 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:19:45,791 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:19:46,228 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 10:19:46,237 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 10:19:46,238 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 10:19:46,389 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 10:19:46,394 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:19:46,399 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 10:19:46,584 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1987, test_r2=-9.9983
+2026-04-19 10:19:46,594 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 10:19:46,595 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 10:19:46,725 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 10:19:46,728 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:19:46,733 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 10:19:46,916 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 10:19:46,924 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 10:19:46,925 - ModelTrainer - INFO - All training complete.
+2026-04-19 10:25:39,460 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:25:39,464 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:25:39,475 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:25:39,475 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:25:39,661 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:25:39,682 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:25:39,693 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:25:39,884 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 10:25:39,892 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 10:25:39,893 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 10:25:40,034 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 10:25:40,036 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:25:40,042 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 10:25:40,161 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1987, test_r2=-9.9983
+2026-04-19 10:25:40,169 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 10:25:40,169 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 10:25:40,314 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 10:25:40,317 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:25:40,323 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 10:25:40,511 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 10:25:40,518 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 10:25:40,519 - ModelTrainer - INFO - All training complete.
+2026-04-19 10:26:19,493 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:26:19,497 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:26:19,507 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:26:19,507 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:26:19,647 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:26:19,655 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:26:19,659 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:26:19,792 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 10:26:19,800 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 10:26:19,801 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 10:26:19,946 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 10:26:19,950 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:26:19,956 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 10:26:20,084 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1987, test_r2=-9.9983
+2026-04-19 10:26:20,093 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 10:26:20,094 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 10:26:20,227 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 10:26:20,230 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:26:20,234 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 10:26:20,365 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 10:26:20,374 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 10:26:20,375 - ModelTrainer - INFO - All training complete.
+2026-04-19 10:31:03,324 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 10:31:03,410 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 10:31:03,439 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 10:31:03,440 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 10:31:05,452 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 10:31:05,477 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:31:05,555 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 10:31:10,709 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 10:31:10,827 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 10:31:10,827 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 10:31:11,175 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 10:31:11,183 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:31:11,188 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 10:31:14,040 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1987, test_r2=-9.9983
+2026-04-19 10:31:14,071 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 10:31:14,071 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 10:31:14,557 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 10:31:14,571 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 10:31:14,609 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 10:31:22,632 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 10:31:22,815 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 10:31:22,816 - ModelTrainer - INFO - All training complete.
+2026-04-19 11:55:18,413 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 11:55:18,431 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 11:55:18,515 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 11:55:18,516 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 11:55:18,876 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 11:55:18,929 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 11:55:18,934 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 11:55:19,190 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 11:55:19,198 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 11:55:19,199 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 11:55:19,415 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 11:55:19,421 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 11:55:19,427 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 11:55:19,586 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1988, test_r2=-10.0063
+2026-04-19 11:55:19,598 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 11:55:19,598 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 11:55:19,878 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 11:55:19,884 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 11:55:19,898 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 11:55:20,121 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 11:55:20,130 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 11:55:20,131 - ModelTrainer - INFO - All training complete.
+2026-04-19 12:08:15,135 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 12:08:15,140 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 12:08:15,153 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 12:08:15,153 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 12:08:15,664 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 12:08:15,689 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:08:15,694 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 12:08:15,699 - ModelTrainer - INFO - Saved SOH model (generic): models\soh_model.joblib
+2026-04-19 12:08:15,969 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 12:08:15,980 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 12:08:15,987 - ModelTrainer - INFO - Saved RUL model (generic): models\rul_model.joblib
+2026-04-19 12:08:15,988 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 12:08:16,243 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 12:08:16,247 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:08:16,253 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 12:08:16,432 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1988, test_r2=-10.0063
+2026-04-19 12:08:16,442 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 12:08:16,442 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 12:08:17,153 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 12:08:17,160 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:08:17,167 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 12:08:17,405 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 12:08:17,414 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 12:08:17,415 - ModelTrainer - INFO - All training complete.
+2026-04-19 12:16:02,273 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 12:16:02,278 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 12:16:02,303 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 12:16:02,303 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 12:16:02,523 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 12:16:02,537 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:16:02,541 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 12:16:02,544 - ModelTrainer - INFO - Saved SOH model (generic): models\soh_model.joblib
+2026-04-19 12:16:02,726 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 12:16:02,734 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 12:16:02,743 - ModelTrainer - INFO - Saved RUL model (generic): models\rul_model.joblib
+2026-04-19 12:16:02,743 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 12:16:03,026 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 12:16:03,030 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:16:03,035 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 12:16:03,245 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1988, test_r2=-10.0063
+2026-04-19 12:16:03,252 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 12:16:03,253 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 12:16:03,508 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 12:16:03,514 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:16:03,520 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 12:16:03,708 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 12:16:03,717 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 12:16:03,717 - ModelTrainer - INFO - All training complete.
+2026-04-19 12:20:21,881 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 12:20:21,891 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 12:20:21,905 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 12:20:21,905 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 12:20:22,376 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 12:20:22,399 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:20:22,409 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 12:20:22,419 - ModelTrainer - INFO - Saved SOH model (generic): models\soh_model.joblib
+2026-04-19 12:20:38,212 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 12:20:38,216 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 12:20:38,230 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 12:20:38,230 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 12:20:38,687 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 12:20:38,692 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:20:38,705 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 12:20:38,715 - ModelTrainer - INFO - Saved SOH model (generic): models\soh_model.joblib
+2026-04-19 12:20:38,823 - ModelTrainer - INFO - Saved preprocessing pipeline: models\data_cleaner.joblib, models\feature_engineer.joblib
+2026-04-19 12:20:40,843 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 12:20:40,853 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 12:20:40,863 - ModelTrainer - INFO - Saved RUL model (generic): models\rul_model.joblib
+2026-04-19 12:20:40,863 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 12:20:41,199 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 12:20:41,204 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:20:41,214 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 12:20:41,726 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1988, test_r2=-10.0063
+2026-04-19 12:20:41,737 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 12:20:41,737 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 12:20:42,019 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 12:20:42,028 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:20:42,042 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 12:20:42,712 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 12:20:42,722 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 12:20:42,722 - ModelTrainer - INFO - All training complete.
+2026-04-19 12:21:53,279 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-04-19 12:21:53,283 - ModelTrainer - INFO - Validating dataset...
+2026-04-19 12:21:53,299 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-04-19 12:21:53,299 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-04-19 12:21:53,926 - ModelTrainer - INFO - B5 preprocessed: X.shape=(219, 11), train/test=175/44
+2026-04-19 12:21:53,947 - ModelTrainer - INFO - B5 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:21:53,955 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-04-19 12:21:53,964 - ModelTrainer - INFO - Saved SOH model (generic): models\soh_model.joblib
+2026-04-19 12:21:53,981 - ModelTrainer - INFO - Saved preprocessing pipeline: models\data_cleaner.joblib, models\feature_engineer.joblib
+2026-04-19 12:21:54,267 - ModelTrainer - INFO - B5 RUL: test_rmse=0.1995, test_r2=-10.3629
+2026-04-19 12:21:54,276 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-04-19 12:21:54,284 - ModelTrainer - INFO - Saved RUL model (generic): models\rul_model.joblib
+2026-04-19 12:21:54,284 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-04-19 12:21:54,518 - ModelTrainer - INFO - B6 preprocessed: X.shape=(209, 11), train/test=167/42
+2026-04-19 12:21:54,522 - ModelTrainer - INFO - B6 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:21:54,532 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-04-19 12:21:54,858 - ModelTrainer - INFO - B6 RUL: test_rmse=0.1988, test_r2=-10.0063
+2026-04-19 12:21:54,866 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-04-19 12:21:54,866 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-04-19 12:21:55,312 - ModelTrainer - INFO - B7 preprocessed: X.shape=(250, 11), train/test=200/50
+2026-04-19 12:21:55,319 - ModelTrainer - INFO - B7 SOH: test_rmse=0.0000, test_r2=1.0000
+2026-04-19 12:21:55,354 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-04-19 12:21:55,606 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
+2026-04-19 12:21:55,614 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-04-19 12:21:55,614 - ModelTrainer - INFO - All training complete.

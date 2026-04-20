@@ -1,0 +1,24 @@
+2026-04-18 23:05:37,621 - feature_engineer - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5, log=feature_engineering.log
+2026-04-18 23:05:37,622 - feature_engineer - INFO - ==================================================
+2026-04-18 23:05:37,622 - feature_engineer - INFO - Starting FeatureEngineer pipeline
+2026-04-18 23:05:37,622 - feature_engineer - INFO - Starting validate_schema
+2026-04-18 23:05:37,622 - feature_engineer - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5, log=feature_engineering.log
+2026-04-18 23:05:37,623 - feature_engineer - INFO - Schema validated: shape=(219, 6), columns=['cycle', 'SOH', 'RUL', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-04-18 23:05:37,734 - feature_engineer - INFO - Data stats:\n         cycle  ...      BCt
+count  219.000  ...  219.000
+mean     0.498  ...    0.507
+std      0.290  ...    0.292
+min      0.000  ...    0.000
+25%      0.249  ...    0.257
+50%      0.498  ...    0.507
+75%      0.747  ...    0.753
+max      1.000  ...    1.000
+
+[8 rows x 6 columns]
+2026-04-18 23:05:37,735 - feature_engineer - WARNING - Optional columns missing: ['current', 'capacity']. Some features skipped.
+2026-04-18 23:05:37,735 - feature_engineer - INFO - Finished validate_schema in 0.1129s
+2026-04-18 23:05:37,842 - feature_engineer - INFO - Generated/normalized 11 features
+2026-04-18 23:05:37,843 - feature_engineer - INFO - Generated 11 normalized features
+2026-04-18 23:05:37,869 - feature_engineer - INFO - Pipeline complete
+2026-04-18 23:05:37,869 - feature_engineer - INFO - ==================================================
+2026-04-18 23:05:37,869 - feature_engineer - INFO - Finished fit_transform in 0.2496s
