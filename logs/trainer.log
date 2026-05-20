@@ -336,3 +336,89 @@
 2026-04-19 12:21:55,606 - ModelTrainer - INFO - B7 RUL: test_rmse=0.1932, test_r2=-10.1172
 2026-04-19 12:21:55,614 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
 2026-04-19 12:21:55,614 - ModelTrainer - INFO - All training complete.
+2026-05-20 13:43:01,060 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-05-20 13:43:01,060 - ModelTrainer - INFO - Validating dataset...
+2026-05-20 13:43:01,070 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-05-20 13:43:01,070 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-05-20 13:43:01,088 - ModelTrainer - INFO -   Raw data: (220, 6)
+2026-05-20 13:43:01,089 - ModelTrainer - INFO -   SOH range: 44.91 - 99.31
+2026-05-20 13:43:01,323 - ModelTrainer - INFO -   Train after cleaning: (175, 6)
+2026-05-20 13:43:01,323 - ModelTrainer - INFO -   Test after cleaning: (44, 6)
+2026-05-20 13:43:01,521 - ModelTrainer - INFO -   Generated 12 features
+2026-05-20 13:43:01,525 - ModelTrainer - INFO -   Train: (175, 12), SOH=55.83-99.31
+2026-05-20 13:43:01,525 - ModelTrainer - INFO -   Test: (44, 12), SOH=44.91-55.80
+2026-05-20 13:43:01,883 - ModelTrainer - INFO - B5 SOH: test_rmse=36.5189, test_r2=-129.1813
+2026-05-20 13:43:01,944 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-05-20 13:43:02,010 - ModelTrainer - INFO - Saved SOH model (generic): models\soh_model.joblib
+2026-05-20 13:43:02,017 - ModelTrainer - INFO - Saved preprocessing pipeline: models\data_cleaner.joblib, models\feature_engineer.joblib
+2026-05-20 13:43:02,318 - ModelTrainer - INFO - B5 RUL: test_rmse=67.2615, test_r2=-27.0565
+2026-05-20 13:43:02,326 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-05-20 13:43:02,337 - ModelTrainer - INFO - Saved RUL model (generic): models\rul_model.joblib
+2026-05-20 13:43:02,338 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-05-20 13:43:02,352 - ModelTrainer - INFO -   Raw data: (210, 6)
+2026-05-20 13:43:02,353 - ModelTrainer - INFO -   SOH range: 47.11 - 99.68
+2026-05-20 13:43:02,609 - ModelTrainer - INFO -   Train after cleaning: (168, 6)
+2026-05-20 13:43:02,609 - ModelTrainer - INFO -   Test after cleaning: (41, 6)
+2026-05-20 13:43:02,767 - ModelTrainer - INFO -   Generated 12 features
+2026-05-20 13:43:02,772 - ModelTrainer - INFO -   Train: (168, 12), SOH=57.73-99.68
+2026-05-20 13:43:02,772 - ModelTrainer - INFO -   Test: (41, 12), SOH=47.11-58.06
+2026-05-20 13:43:03,123 - ModelTrainer - INFO - B6 SOH: test_rmse=7.9907, test_r2=-5.7022
+2026-05-20 13:43:03,177 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-05-20 13:43:03,360 - ModelTrainer - INFO - B6 RUL: test_rmse=41.1814, test_r2=-10.3481
+2026-05-20 13:43:03,368 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-05-20 13:43:03,368 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-05-20 13:43:03,381 - ModelTrainer - INFO -   Raw data: (250, 6)
+2026-05-20 13:43:03,381 - ModelTrainer - INFO -   SOH range: 37.55 - 99.55
+2026-05-20 13:43:03,623 - ModelTrainer - INFO -   Train after cleaning: (200, 6)
+2026-05-20 13:43:03,624 - ModelTrainer - INFO -   Test after cleaning: (50, 6)
+2026-05-20 13:43:03,791 - ModelTrainer - INFO -   Generated 12 features
+2026-05-20 13:43:03,793 - ModelTrainer - INFO -   Train: (200, 12), SOH=49.70-99.55
+2026-05-20 13:43:03,793 - ModelTrainer - INFO -   Test: (50, 12), SOH=37.55-49.78
+2026-05-20 13:43:04,112 - ModelTrainer - INFO - B7 SOH: test_rmse=9.2808, test_r2=-5.8085
+2026-05-20 13:43:04,155 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-05-20 13:43:04,362 - ModelTrainer - INFO - B7 RUL: test_rmse=49.7022, test_r2=-10.8622
+2026-05-20 13:43:04,371 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-05-20 13:43:04,376 - ModelTrainer - INFO - All training complete.
+2026-05-20 13:43:24,936 - ModelTrainer - INFO - ModelTrainer initialized: dataset=Battery_dataset.csv, batteries=['B5', 'B6', 'B7']
+2026-05-20 13:43:24,936 - ModelTrainer - INFO - Validating dataset...
+2026-05-20 13:43:24,944 - ModelTrainer - INFO - Dataset valid: shape=(680, 11), batteries=['B5', 'B6', 'B7']
+2026-05-20 13:43:24,944 - ModelTrainer - INFO - Preprocessing battery B5...
+2026-05-20 13:43:24,954 - ModelTrainer - INFO -   Raw data: (220, 6)
+2026-05-20 13:43:24,954 - ModelTrainer - INFO -   SOH range: 44.91 - 99.31
+2026-05-20 13:43:25,065 - ModelTrainer - INFO -   Train after cleaning: (175, 6)
+2026-05-20 13:43:25,065 - ModelTrainer - INFO -   Test after cleaning: (44, 6)
+2026-05-20 13:43:25,143 - ModelTrainer - INFO -   Generated 12 features
+2026-05-20 13:43:25,146 - ModelTrainer - INFO -   Train: (175, 12), SOH=55.83-99.31
+2026-05-20 13:43:25,146 - ModelTrainer - INFO -   Test: (44, 12), SOH=44.91-55.80
+2026-05-20 13:43:25,484 - ModelTrainer - INFO - B5 SOH: test_rmse=36.5189, test_r2=-129.1813
+2026-05-20 13:43:25,529 - ModelTrainer - INFO - Saved SOH model: models\soh_B5.joblib
+2026-05-20 13:43:25,580 - ModelTrainer - INFO - Saved SOH model (generic): models\soh_model.joblib
+2026-05-20 13:43:25,587 - ModelTrainer - INFO - Saved preprocessing pipeline: models\data_cleaner.joblib, models\feature_engineer.joblib
+2026-05-20 13:43:25,792 - ModelTrainer - INFO - B5 RUL: test_rmse=67.2615, test_r2=-27.0565
+2026-05-20 13:43:25,800 - ModelTrainer - INFO - Saved RUL model: models\rul_B5.joblib
+2026-05-20 13:43:25,808 - ModelTrainer - INFO - Saved RUL model (generic): models\rul_model.joblib
+2026-05-20 13:43:25,808 - ModelTrainer - INFO - Preprocessing battery B6...
+2026-05-20 13:43:25,821 - ModelTrainer - INFO -   Raw data: (210, 6)
+2026-05-20 13:43:25,822 - ModelTrainer - INFO -   SOH range: 47.11 - 99.68
+2026-05-20 13:43:26,051 - ModelTrainer - INFO -   Train after cleaning: (168, 6)
+2026-05-20 13:43:26,051 - ModelTrainer - INFO -   Test after cleaning: (41, 6)
+2026-05-20 13:43:26,258 - ModelTrainer - INFO -   Generated 12 features
+2026-05-20 13:43:26,261 - ModelTrainer - INFO -   Train: (168, 12), SOH=57.73-99.68
+2026-05-20 13:43:26,261 - ModelTrainer - INFO -   Test: (41, 12), SOH=47.11-58.06
+2026-05-20 13:43:26,860 - ModelTrainer - INFO - B6 SOH: test_rmse=7.9907, test_r2=-5.7022
+2026-05-20 13:43:26,941 - ModelTrainer - INFO - Saved SOH model: models\soh_B6.joblib
+2026-05-20 13:43:27,125 - ModelTrainer - INFO - B6 RUL: test_rmse=41.1814, test_r2=-10.3481
+2026-05-20 13:43:27,133 - ModelTrainer - INFO - Saved RUL model: models\rul_B6.joblib
+2026-05-20 13:43:27,133 - ModelTrainer - INFO - Preprocessing battery B7...
+2026-05-20 13:43:27,144 - ModelTrainer - INFO -   Raw data: (250, 6)
+2026-05-20 13:43:27,145 - ModelTrainer - INFO -   SOH range: 37.55 - 99.55
+2026-05-20 13:43:27,289 - ModelTrainer - INFO -   Train after cleaning: (200, 6)
+2026-05-20 13:43:27,289 - ModelTrainer - INFO -   Test after cleaning: (50, 6)
+2026-05-20 13:43:27,366 - ModelTrainer - INFO -   Generated 12 features
+2026-05-20 13:43:27,369 - ModelTrainer - INFO -   Train: (200, 12), SOH=49.70-99.55
+2026-05-20 13:43:27,370 - ModelTrainer - INFO -   Test: (50, 12), SOH=37.55-49.78
+2026-05-20 13:43:27,686 - ModelTrainer - INFO - B7 SOH: test_rmse=9.2808, test_r2=-5.8085
+2026-05-20 13:43:27,774 - ModelTrainer - INFO - Saved SOH model: models\soh_B7.joblib
+2026-05-20 13:43:27,980 - ModelTrainer - INFO - B7 RUL: test_rmse=49.7022, test_r2=-10.8622
+2026-05-20 13:43:27,986 - ModelTrainer - INFO - Saved RUL model: models\rul_B7.joblib
+2026-05-20 13:43:27,986 - ModelTrainer - INFO - All training complete.

@@ -639,3 +639,176 @@ Feature names seen at fit time, yet now missing:
 2026-04-20 01:14:22,932 - dashboard - INFO - Preprocessing summary displayed
 2026-04-20 01:14:22,934 - dashboard - INFO - Training sim for B5
 2026-04-20 01:14:23,121 - dashboard - INFO - Real prediction: cycle=200, SOH=99.4, RUL=204.0
+2026-05-20 09:50:34,052 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 09:50:39,829 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 09:50:39,840 - dashboard - INFO - Training sim for B5
+2026-05-20 09:50:55,684 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 09:50:56,951 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 09:50:56,967 - dashboard - INFO - Training sim for B5
+2026-05-20 09:50:58,270 - dashboard - INFO - Real prediction: cycle=100, SOH=99.3, RUL=209.0
+2026-05-20 13:33:59,738 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:34:03,676 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:34:03,732 - dashboard - INFO - Training sim for B5
+2026-05-20 13:34:27,163 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:34:27,610 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:34:27,613 - dashboard - INFO - Training sim for B5
+2026-05-20 13:34:28,110 - dashboard - INFO - Real prediction: cycle=100, SOH=99.3, RUL=209.0
+2026-05-20 13:34:39,327 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:34:39,928 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:34:40,225 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:34:40,227 - dashboard - INFO - Training sim for B5
+2026-05-20 13:34:40,409 - dashboard - INFO - Real prediction: cycle=200, SOH=99.4, RUL=204.0
+2026-05-20 13:40:18,661 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:40:24,110 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:40:24,114 - dashboard - INFO - Training sim for B5
+2026-05-20 13:40:52,550 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:40:52,996 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:40:52,998 - dashboard - INFO - Training sim for B5
+2026-05-20 13:40:53,500 - dashboard - INFO - Real prediction: cycle=100, SOH=99.3, RUL=209.0
+2026-05-20 13:41:06,257 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:41:06,856 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:41:07,117 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:41:07,119 - dashboard - INFO - Training sim for B5
+2026-05-20 13:41:07,318 - dashboard - INFO - Real prediction: cycle=200, SOH=99.4, RUL=204.0
+2026-05-20 13:42:09,209 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:42:10,048 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:42:10,065 - dashboard - INFO - Training sim for B5
+2026-05-20 13:47:48,106 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:47:49,778 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:47:49,785 - dashboard - INFO - Training sim for B5
+2026-05-20 13:48:05,733 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:06,894 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:48:06,897 - dashboard - INFO - Training sim for B5
+2026-05-20 13:48:07,099 - dashboard - INFO - Real prediction: cycle=100, SOH=88.0, RUL=132.0
+2026-05-20 13:48:15,139 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:15,786 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:16,133 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:48:16,137 - dashboard - INFO - Training sim for B5
+2026-05-20 13:48:16,370 - dashboard - INFO - Real prediction: cycle=200, SOH=86.9, RUL=88.0
+2026-05-20 13:48:24,295 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:24,822 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:25,225 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:48:25,228 - dashboard - INFO - Training sim for B5
+2026-05-20 13:48:25,486 - dashboard - INFO - Real prediction: cycle=800, SOH=86.9, RUL=88.0
+2026-05-20 13:48:29,770 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:30,163 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:48:30,165 - dashboard - INFO - Training sim for B5
+2026-05-20 13:48:30,457 - dashboard - INFO - Real prediction: cycle=800, SOH=86.9, RUL=88.0
+2026-05-20 13:48:36,569 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:37,468 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:37,742 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:48:37,744 - dashboard - INFO - Training sim for B5
+2026-05-20 13:48:37,935 - dashboard - INFO - Real prediction: cycle=50, SOH=94.4, RUL=176.0
+2026-05-20 13:48:47,034 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:47,274 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:47,796 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:48:47,799 - dashboard - INFO - Training sim for B5
+2026-05-20 13:48:48,002 - dashboard - INFO - Real prediction: cycle=5, SOH=98.9, RUL=213.0
+2026-05-20 13:48:49,834 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:48:50,164 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:48:50,166 - dashboard - INFO - Training sim for B5
+2026-05-20 13:48:50,325 - dashboard - INFO - Real prediction: cycle=5, SOH=98.9, RUL=213.0
+2026-05-20 13:51:46,873 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:51:47,613 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:51:47,867 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:51:47,869 - dashboard - INFO - Training sim for B5
+2026-05-20 13:51:48,482 - dashboard - INFO - Real prediction: cycle=5, SOH=98.9, RUL=213.0
+2026-05-20 13:51:52,921 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:51:53,500 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:51:53,801 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:51:53,803 - dashboard - INFO - Training sim for B5
+2026-05-20 13:51:53,991 - dashboard - INFO - Real prediction: cycle=1, SOH=99.2, RUL=218.0
+2026-05-20 13:52:00,580 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:52:01,110 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:52:01,112 - dashboard - INFO - Training sim for B5
+2026-05-20 13:52:01,337 - dashboard - INFO - Real prediction: cycle=1, SOH=99.2, RUL=218.0
+2026-05-20 13:52:05,320 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:52:05,977 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 13:52:06,305 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 13:52:06,307 - dashboard - INFO - Training sim for B5
+2026-05-20 13:52:06,474 - dashboard - INFO - Real prediction: cycle=60, SOH=94.2, RUL=168.0
+2026-05-20 14:23:56,457 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 14:23:57,323 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn'
+2026-05-20 14:23:57,479 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 14:23:57,605 - dashboard - INFO - Training sim for B5
+2026-05-20 14:24:17,077 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 14:24:17,216 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn'
+2026-05-20 14:24:17,216 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 14:24:17,219 - dashboard - INFO - Training sim for B5
+2026-05-20 14:32:49,812 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 14:32:50,430 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn'
+2026-05-20 14:32:50,432 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 14:32:50,448 - dashboard - INFO - Training sim for B5
+2026-05-20 14:33:02,910 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 14:33:03,037 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn'
+2026-05-20 14:33:03,038 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 14:33:03,041 - dashboard - INFO - Training sim for B5
+2026-05-20 14:35:54,511 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 14:35:54,932 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn'
+2026-05-20 14:35:54,933 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 14:35:54,935 - dashboard - INFO - Training sim for B5
+2026-05-20 14:36:09,509 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 14:36:09,629 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn'
+2026-05-20 14:36:09,629 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 14:36:09,631 - dashboard - INFO - Training sim for B5
+2026-05-20 14:42:07,507 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 14:42:08,006 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn'
+2026-05-20 14:42:08,006 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 14:42:08,012 - dashboard - INFO - Training sim for B5
+2026-05-20 14:42:16,063 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 14:42:16,180 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn'
+2026-05-20 14:42:16,181 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 14:42:16,183 - dashboard - INFO - Training sim for B5
+2026-05-20 15:32:06,044 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:32:06,736 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn.utils'
+2026-05-20 15:32:06,738 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:32:06,757 - dashboard - INFO - Training sim for B5
+2026-05-20 15:32:44,526 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:32:44,799 - dashboard - ERROR - Dashboard preprocess failed: No module named 'sklearn.utils'
+2026-05-20 15:32:44,810 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:32:44,816 - dashboard - INFO - Training sim for B5
+2026-05-20 15:41:05,712 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:41:07,174 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:41:07,186 - dashboard - INFO - Training sim for B5
+2026-05-20 15:41:24,904 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:41:25,475 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:41:25,482 - dashboard - INFO - Training sim for B5
+2026-05-20 15:41:25,986 - dashboard - INFO - Real prediction: cycle=100, SOH=88.0, RUL=132.0
+2026-05-20 15:41:44,352 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:41:44,755 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:41:45,315 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:41:45,362 - dashboard - INFO - Training sim for B5
+2026-05-20 15:41:45,647 - dashboard - INFO - Real prediction: cycle=200, SOH=86.9, RUL=88.0
+2026-05-20 15:41:51,287 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:41:51,732 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:41:52,283 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:41:52,287 - dashboard - INFO - Training sim for B5
+2026-05-20 15:41:52,594 - dashboard - INFO - Real prediction: cycle=5, SOH=98.9, RUL=213.0
+2026-05-20 15:41:57,436 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:41:57,856 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:41:58,427 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:41:58,431 - dashboard - INFO - Training sim for B5
+2026-05-20 15:41:58,692 - dashboard - INFO - Real prediction: cycle=1, SOH=99.2, RUL=218.0
+2026-05-20 15:42:05,166 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:42:05,592 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:42:06,137 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:42:06,141 - dashboard - INFO - Training sim for B5
+2026-05-20 15:42:06,409 - dashboard - INFO - Real prediction: cycle=1, SOH=98.8, RUL=218.0
+2026-05-20 15:42:13,828 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:42:14,467 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:42:14,815 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:42:14,821 - dashboard - INFO - Training sim for B5
+2026-05-20 15:42:15,080 - dashboard - INFO - Real prediction: cycle=1, SOH=99.2, RUL=218.0
+2026-05-20 15:42:25,849 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:42:26,103 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:42:26,428 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:42:26,438 - dashboard - INFO - Training sim for B5
+2026-05-20 15:42:26,830 - dashboard - INFO - Real prediction: cycle=1, SOH=99.0, RUL=218.0
+2026-05-20 15:42:34,221 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:42:34,705 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:42:34,711 - dashboard - INFO - Training sim for B5
+2026-05-20 15:42:35,047 - dashboard - INFO - Real prediction: cycle=1, SOH=99.0, RUL=218.0
+2026-05-20 15:42:38,282 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 15:42:38,660 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 15:42:38,663 - dashboard - INFO - Training sim for B5
+2026-05-20 15:42:38,906 - dashboard - INFO - Real prediction: cycle=1, SOH=99.2, RUL=218.0

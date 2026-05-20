@@ -728,3 +728,134 @@
 2026-04-20 01:14:20,183 - rul_model - INFO - Model loaded from models\rul_model.joblib
 2026-04-20 01:14:22,570 - rul_model - INFO - Model loaded from models\rul_model.joblib
 2026-04-20 01:14:23,116 - rul_model - INFO - Predictions made: 1 samples, mean: 204.19, std: 0.00
+2026-05-20 09:43:34,136 - rul_model - INFO - Training started: 171 samples, 5 features
+2026-05-20 09:43:34,137 - rul_model - INFO - Target stats - mean: 132.12, std: 50.35, min/max: [44.0, 219.0]
+2026-05-20 09:43:37,091 - rul_model - INFO - Training complete. Metrics - MSE: 14.3816, MAE: 1.1659, R2: 0.9943
+2026-05-20 09:43:37,091 - rul_model - INFO - Best iteration: N/A (no early stopping)
+2026-05-20 09:43:37,094 - rul_model - INFO - Predictions made: 44 samples, mean: 99.71, std: 0.02
+2026-05-20 09:45:16,028 - rul_model - INFO - Training started: 171 samples, 5 features
+2026-05-20 09:45:16,028 - rul_model - INFO - Target stats - mean: 132.12, std: 50.35, min/max: [44.0, 219.0]
+2026-05-20 09:45:16,129 - rul_model - INFO - Training complete. Metrics - MSE: 14.3816, MAE: 1.1659, R2: 0.9943
+2026-05-20 09:45:16,130 - rul_model - INFO - Best iteration: N/A (no early stopping)
+2026-05-20 09:45:16,132 - rul_model - INFO - Predictions made: 44 samples, mean: 99.71, std: 0.02
+2026-05-20 09:46:23,047 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 09:50:10,168 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 09:50:34,002 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 09:50:55,651 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 09:50:58,260 - rul_model - INFO - Predictions made: 1 samples, mean: 209.27, std: 0.00
+2026-05-20 12:34:06,584 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:31:49,876 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:33:41,507 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:33:59,689 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:34:27,131 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:34:28,106 - rul_model - INFO - Predictions made: 1 samples, mean: 209.27, std: 0.00
+2026-05-20 13:34:39,301 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:34:39,909 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:34:40,405 - rul_model - INFO - Predictions made: 1 samples, mean: 204.19, std: 0.00
+2026-05-20 13:40:10,800 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:40:18,499 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:40:52,525 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:40:53,494 - rul_model - INFO - Predictions made: 1 samples, mean: 209.27, std: 0.00
+2026-05-20 13:41:06,234 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:41:06,837 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:41:07,313 - rul_model - INFO - Predictions made: 1 samples, mean: 204.19, std: 0.00
+2026-05-20 13:41:47,936 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:42:09,131 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:43:02,019 - rul_model - INFO - Training started: 175 samples, 12 features
+2026-05-20 13:43:02,020 - rul_model - INFO - Target stats - mean: 131.98, std: 50.56, min/max: [44.0, 219.0]
+2026-05-20 13:43:02,312 - rul_model - INFO - Training complete. Metrics - MSE: 14.9250, MAE: 1.1423, R2: 0.9942
+2026-05-20 13:43:02,313 - rul_model - INFO - Best iteration: N/A
+2026-05-20 13:43:02,315 - rul_model - INFO - Predictions made: 44 samples, mean: 87.56, std: 0.29
+2026-05-20 13:43:02,326 - rul_model - INFO - Model saved to models\rul_B5.joblib
+2026-05-20 13:43:02,337 - rul_model - INFO - Model saved to models\rul_model.joblib
+2026-05-20 13:43:03,178 - rul_model - INFO - Training started: 168 samples, 12 features
+2026-05-20 13:43:03,178 - rul_model - INFO - Target stats - mean: 125.50, std: 48.50, min/max: [42.0, 209.0]
+2026-05-20 13:43:03,357 - rul_model - INFO - Training complete. Metrics - MSE: 10.6792, MAE: 0.9652, R2: 0.9955
+2026-05-20 13:43:03,357 - rul_model - INFO - Best iteration: N/A
+2026-05-20 13:43:03,359 - rul_model - INFO - Predictions made: 41 samples, mean: 59.81, std: 3.45
+2026-05-20 13:43:03,368 - rul_model - INFO - Model saved to models\rul_B6.joblib
+2026-05-20 13:43:04,155 - rul_model - INFO - Training started: 200 samples, 12 features
+2026-05-20 13:43:04,156 - rul_model - INFO - Target stats - mean: 149.50, std: 57.73, min/max: [50.0, 249.0]
+2026-05-20 13:43:04,358 - rul_model - INFO - Training complete. Metrics - MSE: 18.0680, MAE: 1.2687, R2: 0.9946
+2026-05-20 13:43:04,358 - rul_model - INFO - Best iteration: N/A
+2026-05-20 13:43:04,360 - rul_model - INFO - Predictions made: 50 samples, mean: 72.18, std: 3.84
+2026-05-20 13:43:04,371 - rul_model - INFO - Model saved to models\rul_B7.joblib
+2026-05-20 13:43:25,588 - rul_model - INFO - Training started: 175 samples, 12 features
+2026-05-20 13:43:25,588 - rul_model - INFO - Target stats - mean: 131.98, std: 50.56, min/max: [44.0, 219.0]
+2026-05-20 13:43:25,788 - rul_model - INFO - Training complete. Metrics - MSE: 14.9250, MAE: 1.1423, R2: 0.9942
+2026-05-20 13:43:25,788 - rul_model - INFO - Best iteration: N/A
+2026-05-20 13:43:25,790 - rul_model - INFO - Predictions made: 44 samples, mean: 87.56, std: 0.29
+2026-05-20 13:43:25,800 - rul_model - INFO - Model saved to models\rul_B5.joblib
+2026-05-20 13:43:25,807 - rul_model - INFO - Model saved to models\rul_model.joblib
+2026-05-20 13:43:26,942 - rul_model - INFO - Training started: 168 samples, 12 features
+2026-05-20 13:43:26,942 - rul_model - INFO - Target stats - mean: 125.50, std: 48.50, min/max: [42.0, 209.0]
+2026-05-20 13:43:27,121 - rul_model - INFO - Training complete. Metrics - MSE: 10.6792, MAE: 0.9652, R2: 0.9955
+2026-05-20 13:43:27,121 - rul_model - INFO - Best iteration: N/A
+2026-05-20 13:43:27,123 - rul_model - INFO - Predictions made: 41 samples, mean: 59.81, std: 3.45
+2026-05-20 13:43:27,133 - rul_model - INFO - Model saved to models\rul_B6.joblib
+2026-05-20 13:43:27,775 - rul_model - INFO - Training started: 200 samples, 12 features
+2026-05-20 13:43:27,775 - rul_model - INFO - Target stats - mean: 149.50, std: 57.73, min/max: [50.0, 249.0]
+2026-05-20 13:43:27,975 - rul_model - INFO - Training complete. Metrics - MSE: 18.0680, MAE: 1.2687, R2: 0.9946
+2026-05-20 13:43:27,975 - rul_model - INFO - Best iteration: N/A
+2026-05-20 13:43:27,977 - rul_model - INFO - Predictions made: 50 samples, mean: 72.18, std: 3.84
+2026-05-20 13:43:27,986 - rul_model - INFO - Model saved to models\rul_B7.joblib
+2026-05-20 13:47:41,329 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:47:48,008 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:05,464 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:07,095 - rul_model - INFO - Predictions made: 1 samples, mean: 132.06, std: 0.00
+2026-05-20 13:48:15,115 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:15,761 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:16,366 - rul_model - INFO - Predictions made: 1 samples, mean: 88.98, std: 0.00
+2026-05-20 13:48:24,252 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:24,788 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:25,479 - rul_model - INFO - Predictions made: 1 samples, mean: 88.98, std: 0.00
+2026-05-20 13:48:29,736 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:30,452 - rul_model - INFO - Predictions made: 1 samples, mean: 88.98, std: 0.00
+2026-05-20 13:48:36,548 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:37,447 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:37,931 - rul_model - INFO - Predictions made: 1 samples, mean: 176.23, std: 0.00
+2026-05-20 13:48:47,014 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:47,252 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:47,998 - rul_model - INFO - Predictions made: 1 samples, mean: 213.10, std: 0.00
+2026-05-20 13:48:49,811 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:48:50,321 - rul_model - INFO - Predictions made: 1 samples, mean: 213.10, std: 0.00
+2026-05-20 13:51:46,854 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:51:47,600 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:51:48,476 - rul_model - INFO - Predictions made: 1 samples, mean: 213.10, std: 0.00
+2026-05-20 13:51:52,868 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:51:53,343 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:51:53,984 - rul_model - INFO - Predictions made: 1 samples, mean: 218.78, std: 0.00
+2026-05-20 13:52:00,490 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:52:01,328 - rul_model - INFO - Predictions made: 1 samples, mean: 218.78, std: 0.00
+2026-05-20 13:52:05,291 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:52:05,959 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 13:52:06,470 - rul_model - INFO - Predictions made: 1 samples, mean: 168.26, std: 0.00
+2026-05-20 14:25:56,292 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:38:15,894 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:40:57,260 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:41:05,600 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:41:24,879 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:41:25,980 - rul_model - INFO - Predictions made: 1 samples, mean: 132.06, std: 0.00
+2026-05-20 15:41:44,292 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:41:44,729 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:41:45,641 - rul_model - INFO - Predictions made: 1 samples, mean: 88.98, std: 0.00
+2026-05-20 15:41:51,265 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:41:51,682 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:41:52,586 - rul_model - INFO - Predictions made: 1 samples, mean: 213.10, std: 0.00
+2026-05-20 15:41:57,413 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:41:57,817 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:41:58,687 - rul_model - INFO - Predictions made: 1 samples, mean: 218.78, std: 0.00
+2026-05-20 15:42:05,145 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:42:05,546 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:42:06,404 - rul_model - INFO - Predictions made: 1 samples, mean: 218.45, std: 0.00
+2026-05-20 15:42:13,799 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:42:14,284 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:42:15,075 - rul_model - INFO - Predictions made: 1 samples, mean: 218.78, std: 0.00
+2026-05-20 15:42:25,806 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:42:26,084 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:42:26,821 - rul_model - INFO - Predictions made: 1 samples, mean: 218.78, std: 0.00
+2026-05-20 15:42:34,149 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:42:35,042 - rul_model - INFO - Predictions made: 1 samples, mean: 218.78, std: 0.00
+2026-05-20 15:42:38,045 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:42:38,261 - rul_model - INFO - Model loaded from models\rul_model.joblib
+2026-05-20 15:42:38,901 - rul_model - INFO - Predictions made: 1 samples, mean: 218.78, std: 0.00

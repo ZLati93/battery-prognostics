@@ -37,17 +37,20 @@ def mock_rul_model():
 
 @pytest.fixture
 def client(mock_soh_model, mock_rul_model):
-    # Start with lifespan off to control globals
-    test_client = TestClient(app, lifespan="off")
+    test_client = TestClient(app)
     # Set mocks for happy paths
-    app.state.soh_model = mock_soh_model  # Note: globals are module-level, but lifespan sets them
+    # patch module globals used by endpoints
+    import main as _m
+    _m.soh_model = mock_soh_model
+    _m.rul_model = mock_rul_model
+    app.state.soh_model = mock_soh_model
     app.state.rul_model = mock_rul_model
     yield test_client
     test_client.close()
 
 @pytest.fixture
 def error_client():
-    test_client = TestClient(app, lifespan="off")
+    test_client = TestClient(app)
     # No models set for 500 tests
     yield test_client
     test_client.close()

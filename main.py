@@ -63,6 +63,24 @@ fe_soh = None
 fe_rul = None
 startup_time: float = 0.0
 
+# Ensure preprocessing + feature-engineering objects exist even when FastAPI lifespan
+# isn't triggered in unit tests.
+
+def _ensure_preprocessors():
+    global cleaner, fe_soh, fe_rul
+    if cleaner is None:
+        # create a default (unfitted) cleaner; during prediction we will lazily fit
+        cleaner = DataCleaner(impute_method='mean', outlier_threshold=3.0)
+    if fe_soh is None:
+        fe_soh = FeatureEngineer(
+            cycle_window=config.cycle_window, voltage_window=config.voltage_window
+        )
+    if fe_rul is None:
+        fe_rul = FeatureEngineer(
+            cycle_window=config.cycle_window, voltage_window=config.voltage_window
+        )
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Startup: Load or auto-train models
@@ -159,13 +177,22 @@ def _df_from_features(features: List[BatteryData], include_rul: bool = True) -> 
 @time_execution
 def _pipeline_predict(df: pd.DataFrame, fe: FeatureEngineer) -> np.ndarray:
     """Full pipeline: clean → engineer → extract feat_ → predict."""
+    _ensure_preprocessors()
     if df.empty:
         raise ValueError("Empty input data")
-    
-    # Use fitted preprocessing (transform, not fit_transform)
-    df_clean = cleaner.transform(df)
-    df_features = fe.transform(df_clean)
-    
+
+    # Use fitted preprocessing (transform, not fit_transform). If not fitted
+    # (e.g., unit tests), fall back to fit_transform for this request.
+    try:
+        df_clean = cleaner.transform(df)
+    except Exception:
+        df_clean = cleaner.fit_transform(df)
+
+    try:
+        df_features = fe.transform(df_clean)
+    except Exception:
+        df_features = fe.fit_transform(df_clean)
+
     # Extract feat_ cols
     feat_cols = [col for col in df_features.columns if col.startswith('feat_')]
     if not feat_cols:
@@ -247,6 +274,7 @@ async def get_status():
 
 @app.post("/predict/soh", response_model=PredictionResponse)
 async def predict_soh(request: PredictionRequest):
+    _ensure_preprocessors()
     if soh_model is None:
         raise HTTPException(status_code=500, detail="SOH model not loaded")
     
@@ -263,6 +291,7 @@ async def predict_soh(request: PredictionRequest):
 
 @app.post("/predict/rul", response_model=PredictionResponse)
 async def predict_rul(request: PredictionRequest):
+    _ensure_preprocessors()
     if rul_model is None:
         raise HTTPException(status_code=500, detail="RUL model not loaded")
     

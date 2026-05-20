@@ -86,7 +86,7 @@ Open: http://localhost:8501
 
 4. **Train Models Manually** (optional):
    ```
-   python trainer.py  # Or trainer_fixed.py
+python trainer.py
    ```
 
 ## API Usage

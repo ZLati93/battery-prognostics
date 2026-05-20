@@ -30,7 +30,11 @@ class DataLoader:
         if not os.path.exists(file_path):
             raise FileNotFoundError(f"File not found: {file_path}")
         
-        self.df = pd.read_csv(file_path)
+        try:
+            self.df = pd.read_csv(file_path)
+        except pd.errors.EmptyDataError:
+            raise ValueError("CSV file is empty")
+
         if self.df.empty:
             raise ValueError("CSV file is empty")
         

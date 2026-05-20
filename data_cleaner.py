@@ -6,18 +6,8 @@ from sklearn.preprocessing import MinMaxScaler
 from logger import get_logger
 
 class DataCleaner(BaseEstimator, TransformerMixin):
-    """
-    DataCleaner for handling missing values, outliers, and normalization.
-    
-    Configurable pipeline: impute/drop missing -> remove z-score outliers -> MinMax normalize.
-    Logs all steps to file for reproducibility. Works with pandas DataFrame.
-    
-    Example:
-        loader = DataLoader('Battery_dataset.csv')
-        df = loader.filter_battery('B5').select_columns(['cycle', 'SOH', 'RUL']).df
-        cleaner = DataCleaner(impute_method='mean', outlier_threshold=3.0)
-        cleaned_df = cleaner.fit_transform(df)
-    """
+    # handles missing/outliers/normalization for numeric columns
+
     
     def __init__(
         self,
@@ -32,15 +22,14 @@ class DataCleaner(BaseEstimator, TransformerMixin):
         self.random_state = random_state
         self.numerical_columns = numerical_columns
         self.logger = get_logger('preprocessing')
-        self.logger.info(f"DataCleaner initialized: impute={self.impute_method}, "
-                        f"outlier_thresh={self.outlier_threshold}")
+        self.logger.info(f"cleaner: init impute={self.impute_method} thr={self.outlier_threshold}")
         self.scaler = MinMaxScaler()
         self._is_fitted = False
     
 
     
     def _get_numerical_columns(self, df: pd.DataFrame) -> List[str]:
-        """Identify numerical columns, exclude battery_id if present."""
+        # figure out which columns to treat as numeric
         if self.numerical_columns:
             return [col for col in self.numerical_columns if col in df.columns]
         cols = df.select_dtypes(include=[np.number]).columns.tolist()
@@ -49,9 +38,7 @@ class DataCleaner(BaseEstimator, TransformerMixin):
         return cols
 
     def sanitize_numerics(self, df: pd.DataFrame) -> pd.DataFrame:
-        """
-        Global sanitization: replace inf/NaN, clip extremes.
-        """
+        # sanitize inf/NaN and clip extreme values
         num_cols = self._get_numerical_columns(df)
         if num_cols:
             # Replace inf/-inf → NaN
@@ -60,15 +47,15 @@ class DataCleaner(BaseEstimator, TransformerMixin):
             df[num_cols] = df[num_cols].fillna(df[num_cols].mean())
             # Clip extremes (safe range for FE + scaler)
             df[num_cols] = np.clip(df[num_cols], -1e6, 1e6)
-            self.logger.info(f"Sanitized {len(num_cols)} columns: inf/NaN/extremes handled")
+            self.logger.info(f"cleaner: sanitized {len(num_cols)} cols")
         return df
     
     def handle_missing(self, df: pd.DataFrame) -> pd.DataFrame:
-        """Handle missing values based on config."""
+        # impute/drop depending on self.impute_method
         initial_shape = df.shape
         missing_pct = (df.isnull().sum() / len(df) * 100).sum()
         df = self.sanitize_numerics(df)
-        self.logger.info(f"Missing values: {missing_pct:.2f}% total. Shape: {initial_shape}")
+        self.logger.info(f"missing: {missing_pct:.2f}% total, shape={initial_shape}")
         
         num_cols = self._get_numerical_columns(df)
         
@@ -81,17 +68,17 @@ class DataCleaner(BaseEstimator, TransformerMixin):
             raise ValueError(f"Invalid impute_method: {self.impute_method}")
         
         final_shape = df.shape
-        self.logger.info(f"After handle_missing ({self.impute_method}): Shape {final_shape}")
+        self.logger.info(f"missing handled ({self.impute_method}): shape={final_shape}")
         return df
     
     def remove_outliers(self, df: pd.DataFrame, threshold: Optional[float] = None) -> pd.DataFrame:
-        """Remove outliers using z-score on numerical columns."""
+        # drop rows with z-score outliers
         if threshold is None:
             threshold = self.outlier_threshold
         
         initial_shape = df.shape
         num_cols = self._get_numerical_columns(df)
-        self.logger.info(f"Removing outliers (z > {threshold}) on cols: {num_cols}. Shape: {initial_shape}")
+        self.logger.info(f"outliers: z>{threshold}, shape={initial_shape}")
         
         if not num_cols:
             return df
@@ -102,11 +89,11 @@ class DataCleaner(BaseEstimator, TransformerMixin):
         
         final_shape = df.shape
         removed_pct = (1 - len(df) / initial_shape[0]) * 100
-        self.logger.info(f"After remove_outliers: {removed_pct:.2f}% rows removed. Shape: {final_shape}")
+        self.logger.info(f"outliers removed: {removed_pct:.2f}%, shape now={final_shape}")
         return df
     
     def normalize(self, df: pd.DataFrame) -> pd.DataFrame:
-        """Normalize numerical features with MinMaxScaler (0-1), excluding target variables."""
+        # minmax scale features, leave targets alone
         initial_shape = df.shape
         num_cols = self._get_numerical_columns(df)
         
@@ -114,41 +101,40 @@ class DataCleaner(BaseEstimator, TransformerMixin):
         target_vars = ['SOH', 'RUL']
         feature_cols = [col for col in num_cols if col not in target_vars]
         
-        self.logger.info(f"Normalizing feature cols: {feature_cols} (excluding targets: {target_vars}). Shape: {initial_shape}")
-        
+        self.logger.info(f"normalize: shape={initial_shape}, n_feat={len(feature_cols)}")
+
         if feature_cols:
             df[feature_cols] = self.scaler.fit_transform(df[feature_cols])
-            self.logger.info(f"MinMaxScaler range: 0-{self.scaler.scale_} "
-                           f"(min={self.scaler.min_}, feature_range={self.scaler.feature_range})")
-        
+            df[feature_cols] = df[feature_cols].astype(float)
+            # Numerical safety: clip to [0, 1]
+            df[feature_cols] = np.clip(df[feature_cols], 0.0, 1.0)
+            self.logger.info("normalize: done")
+
         final_shape = df.shape
-        self.logger.info(f"After normalize: Shape {final_shape}")
+        self.logger.info(f"normalize: shape={final_shape}")
         return df
     
     def fit_transform(self, X: pd.DataFrame, **fit_params) -> pd.DataFrame:
-        """Full cleaning pipeline: missing -> outliers -> normalize."""
+        # fit + clean
         df = X.copy()
-        self.logger.info("="*50)
-        self.logger.info("Starting full DataCleaner pipeline")
+        self.logger.info("cleaner: starting")
         
         df = self.sanitize_numerics(df)
         df = self.handle_missing(df)
         df = self.remove_outliers(df)
         df = self.normalize(df)
-        df = self.sanitize_numerics(df)  # Final safety pass
         
         self._is_fitted = True
-        self.logger.info("Pipeline complete")
-        self.logger.info("="*50)
+        self.logger.info("cleaner: done")
         return df
     
     def transform(self, X: pd.DataFrame) -> pd.DataFrame:
-        """Apply fitted transformations without re-fitting."""
+        # clean with fitted params
         if not self._is_fitted:
             raise ValueError("DataCleaner must be fitted before transform")
         
         df = X.copy()
-        self.logger.info("Starting DataCleaner transform")
+        self.logger.info("cleaner: transform")
         
         df = self.sanitize_numerics(df)
         df = self.handle_missing(df)
@@ -161,11 +147,10 @@ class DataCleaner(BaseEstimator, TransformerMixin):
         
         if feature_cols:
             df[feature_cols] = self.scaler.transform(df[feature_cols])
-            self.logger.info(f"Applied fitted MinMaxScaler to {len(feature_cols)} feature columns")
+            self.logger.info(f"normalize: applied to {len(feature_cols)} cols")
         
-        df = self.sanitize_numerics(df)  # Final safety pass
-        
-        self.logger.info("DataCleaner transform complete")
+        df = self.sanitize_numerics(df)
+        self.logger.info("cleaner: transform done")
         return df
 
 # Note: Requires 'from data_loader import DataLoader' for DataLoader integration

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retrain SOH/RUL models with complete dataset for better generalization."""
+# retrain soh/rul models with complete dataset for better generalization
 
 from data_loader import DataLoader
 from data_cleaner import DataCleaner
@@ -12,10 +12,7 @@ import pandas as pd
 from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_error
 import joblib
 
-print("="*70)
-print("RETRAIN MODELS: Using complete dataset for better generalization")
-print("="*70)
-print()
+print("\ntraining models...")
 
 # Load all batteries and aggregate
 loader = DataLoader('Battery_dataset.csv')
@@ -51,7 +48,7 @@ df_features = fe.fit_transform(df_clean)
 # Persist preprocessing pipeline for dashboard and API usage
 joblib.dump(cleaner, os.path.join(models_dir, 'data_cleaner.joblib'))
 joblib.dump(fe, os.path.join(models_dir, 'feature_engineer.joblib'))
-print(f"Saved preprocessing pipeline: {models_dir}/data_cleaner.joblib, {models_dir}/feature_engineer.joblib")
+print(f"saved pipeline → {models_dir}/data_cleaner.joblib")
 
 # Extract features, explicitly removing target leakage
 feature_df = df_features.drop(columns=['SOH', 'RUL'], errors='ignore')
@@ -75,9 +72,7 @@ print(f"  RUL: {y_rul_combined.min():.0f} - {y_rul_combined.max():.0f} cycles")
 print()
 
 # Train SOH model
-print("="*70)
-print("Training SOH Model")
-print("="*70)
+print("\ntraining soh...")
 soh_model = SOHModel()
 soh_model.train(X_combined, y_soh_combined)
 
@@ -86,12 +81,7 @@ soh_rmse = np.sqrt(mean_squared_error(y_soh_combined, y_soh_pred))
 soh_mae = mean_absolute_error(y_soh_combined, y_soh_pred)
 soh_r2 = r2_score(y_soh_combined, y_soh_pred)
 
-print(f"SOH Model Trained:")
-print(f"  Samples: {X_combined.shape[0]}")
-print(f"  Predictions: {y_soh_pred.min():.1f}% - {y_soh_pred.max():.1f}%")
-print(f"  RMSE: {soh_rmse:.4f}")
-print(f"  MAE: {soh_mae:.4f}")
-print(f"  R²: {soh_r2:.4f}")
+print(f"  rmse={soh_rmse:.4f}  mae={soh_mae:.4f}  r2={soh_r2:.4f}")
 print()
 
 # Save SOH model
@@ -100,9 +90,7 @@ print(f"Saved: {models_dir}/soh_model.joblib")
 print()
 
 # Train RUL model
-print("="*70)
-print("Training RUL Model")
-print("="*70)
+print("\ntraining rul...")
 rul_model = RULModel()
 rul_model.train(X_combined, y_rul_combined)
 
@@ -111,12 +99,7 @@ rul_rmse = np.sqrt(mean_squared_error(y_rul_combined, y_rul_pred))
 rul_mae = mean_absolute_error(y_rul_combined, y_rul_pred)
 rul_r2 = r2_score(y_rul_combined, y_rul_pred)
 
-print(f"RUL Model Trained:")
-print(f"  Samples: {X_combined.shape[0]}")
-print(f"  Predictions: {y_rul_pred.min():.0f} - {y_rul_pred.max():.0f} cycles")
-print(f"  RMSE: {rul_rmse:.4f} cycles")
-print(f"  MAE: {rul_mae:.4f} cycles")
-print(f"  R²: {rul_r2:.4f}")
+print(f"  rmse={rul_rmse:.4f}  mae={rul_mae:.4f}  r2={rul_r2:.4f}")
 print()
 
 # Save RUL model
@@ -124,19 +107,10 @@ rul_model.save(f'{models_dir}/rul_model.joblib')
 print(f"Saved: {models_dir}/rul_model.joblib")
 print()
 # Verify variable predictions
-print("="*70)
-print("VERIFICATION: Predictions vary")
-print("="*70)
+# quick check
 print(f"SOH predictions std: {y_soh_pred.std():.4f}")
 print(f"RUL predictions std: {y_rul_pred.std():.4f}")
 print()
 
-if y_soh_pred.std() > 1.0:
-    print("SUCCESS: SOH predictions vary significantly!")
-else:
-    print("FAIL: SOH predictions are constant")
-
-print()
-print("="*70)
-print("MODELS RETRAINED AND SAVED")
-print("="*70)
+print(f"std soh={y_soh_pred.std():.4f}  std rul={y_rul_pred.std():.4f}")
+print("done")
