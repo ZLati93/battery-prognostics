@@ -812,3 +812,25 @@ Feature names seen at fit time, yet now missing:
 2026-05-20 15:42:38,660 - dashboard - INFO - Preprocessing summary displayed
 2026-05-20 15:42:38,663 - dashboard - INFO - Training sim for B5
 2026-05-20 15:42:38,906 - dashboard - INFO - Real prediction: cycle=1, SOH=99.2, RUL=218.0
+2026-05-20 16:13:16,411 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 16:13:19,702 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 16:13:19,706 - dashboard - INFO - Training sim for B5
+2026-05-20 16:13:34,931 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 16:13:35,345 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 16:13:35,347 - dashboard - INFO - Training sim for B5
+2026-05-20 16:13:35,537 - dashboard - INFO - Real prediction: cycle=100, SOH=88.0, RUL=132.0
+2026-05-20 16:13:44,376 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 16:13:44,942 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 16:13:45,193 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 16:13:45,200 - dashboard - INFO - Training sim for B5
+2026-05-20 16:13:45,412 - dashboard - INFO - Real prediction: cycle=300, SOH=86.9, RUL=88.0
+2026-05-20 16:13:55,632 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 16:13:56,246 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 16:13:56,503 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 16:13:56,506 - dashboard - INFO - Training sim for B5
+2026-05-20 16:13:56,687 - dashboard - INFO - Real prediction: cycle=400, SOH=86.9, RUL=88.0
+2026-05-20 16:14:06,994 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 16:14:07,551 - dashboard - INFO - Data loaded: 680 rows, batteries: ['B5', 'B6', 'B7']
+2026-05-20 16:14:07,802 - dashboard - INFO - Preprocessing summary displayed
+2026-05-20 16:14:07,804 - dashboard - INFO - Training sim for B5
+2026-05-20 16:14:07,984 - dashboard - INFO - Real prediction: cycle=1, SOH=99.2, RUL=218.0

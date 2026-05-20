@@ -16220,3 +16220,674 @@ max    0.398  ...  1.005
 2026-05-20 13:52:06,418 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
 2026-05-20 13:52:06,419 - preprocessing - INFO - timing: validate_schema done (0.0041s)
 2026-05-20 13:52:06,451 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 15:41:06,340 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:41:06,344 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:41:06,513 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:06,730 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:06,835 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:41:06,887 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:41:06,895 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:41:06,924 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:41:06,925 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:41:06,960 - preprocessing - INFO - normalize: done
+2026-05-20 15:41:06,961 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:41:06,961 - preprocessing - INFO - cleaner: done
+2026-05-20 15:41:06,967 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:41:06,969 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:41:06,975 - preprocessing - INFO - fe: start
+2026-05-20 15:41:06,976 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:41:06,977 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:41:07,077 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:41:07,078 - preprocessing - INFO - timing: validate_schema done (0.1019s)
+2026-05-20 15:41:07,128 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:41:07,129 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:41:07,130 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:41:07,130 - preprocessing - INFO - pipeline: done
+2026-05-20 15:41:07,131 - preprocessing - INFO - timing: fit_transform done (0.1619s)
+2026-05-20 15:41:25,199 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:41:25,201 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:41:25,272 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:25,318 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:25,318 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:41:25,330 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:41:25,334 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:41:25,346 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:41:25,347 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:41:25,378 - preprocessing - INFO - normalize: done
+2026-05-20 15:41:25,378 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:41:25,379 - preprocessing - INFO - cleaner: done
+2026-05-20 15:41:25,385 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:41:25,386 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:41:25,387 - preprocessing - INFO - fe: start
+2026-05-20 15:41:25,388 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:41:25,389 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:41:25,402 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:41:25,403 - preprocessing - INFO - timing: validate_schema done (0.0149s)
+2026-05-20 15:41:25,450 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:41:25,451 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:41:25,451 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:41:25,452 - preprocessing - INFO - pipeline: done
+2026-05-20 15:41:25,453 - preprocessing - INFO - timing: fit_transform done (0.0666s)
+2026-05-20 15:41:25,509 - preprocessing - INFO - cleaner: transform
+2026-05-20 15:41:25,542 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:25,565 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:25,565 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 15:41:25,572 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 15:41:25,573 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 15:41:25,589 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 15:41:25,613 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 15:41:25,769 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:25,816 - preprocessing - INFO - cleaner: transform done
+2026-05-20 15:41:25,819 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:41:25,844 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 15:41:25,852 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 15:41:25,852 - preprocessing - INFO - timing: validate_schema done (0.0336s)
+2026-05-20 15:41:25,930 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 15:41:44,852 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:41:44,855 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:41:44,918 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:44,965 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:44,966 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:41:44,972 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:41:44,973 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:41:44,988 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:41:44,989 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:41:45,020 - preprocessing - INFO - normalize: done
+2026-05-20 15:41:45,021 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:41:45,021 - preprocessing - INFO - cleaner: done
+2026-05-20 15:41:45,025 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:41:45,025 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:41:45,027 - preprocessing - INFO - fe: start
+2026-05-20 15:41:45,028 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:41:45,032 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:41:45,040 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:41:45,041 - preprocessing - INFO - timing: validate_schema done (0.0133s)
+2026-05-20 15:41:45,091 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:41:45,115 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:41:45,116 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:41:45,126 - preprocessing - INFO - pipeline: done
+2026-05-20 15:41:45,156 - preprocessing - INFO - timing: fit_transform done (0.1311s)
+2026-05-20 15:41:45,428 - preprocessing - INFO - cleaner: transform
+2026-05-20 15:41:45,456 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:45,478 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:45,481 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 15:41:45,489 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 15:41:45,490 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 15:41:45,503 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 15:41:45,508 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 15:41:45,539 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:45,539 - preprocessing - INFO - cleaner: transform done
+2026-05-20 15:41:45,540 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:41:45,540 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 15:41:45,543 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 15:41:45,543 - preprocessing - INFO - timing: validate_schema done (0.0038s)
+2026-05-20 15:41:45,592 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 15:41:51,380 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:41:51,382 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:41:51,460 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:51,588 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:51,610 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:41:51,651 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:41:51,659 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:41:51,675 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:41:51,677 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:41:51,746 - preprocessing - INFO - normalize: done
+2026-05-20 15:41:51,758 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:41:51,764 - preprocessing - INFO - cleaner: done
+2026-05-20 15:41:51,996 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:41:51,999 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:41:52,071 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:52,122 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:52,122 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:41:52,134 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:41:52,135 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:41:52,151 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:41:52,153 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:41:52,187 - preprocessing - INFO - normalize: done
+2026-05-20 15:41:52,187 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:41:52,187 - preprocessing - INFO - cleaner: done
+2026-05-20 15:41:52,192 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:41:52,193 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:41:52,195 - preprocessing - INFO - fe: start
+2026-05-20 15:41:52,195 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:41:52,196 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:41:52,205 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:41:52,205 - preprocessing - INFO - timing: validate_schema done (0.0102s)
+2026-05-20 15:41:52,264 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:41:52,264 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:41:52,264 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:41:52,265 - preprocessing - INFO - pipeline: done
+2026-05-20 15:41:52,265 - preprocessing - INFO - timing: fit_transform done (0.0722s)
+2026-05-20 15:41:52,318 - preprocessing - INFO - cleaner: transform
+2026-05-20 15:41:52,359 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:52,398 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:52,399 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 15:41:52,430 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 15:41:52,432 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 15:41:52,452 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 15:41:52,465 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 15:41:52,488 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:52,488 - preprocessing - INFO - cleaner: transform done
+2026-05-20 15:41:52,488 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:41:52,490 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 15:41:52,495 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 15:41:52,496 - preprocessing - INFO - timing: validate_schema done (0.0072s)
+2026-05-20 15:41:52,554 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 15:41:57,538 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:41:57,540 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:41:57,603 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:57,752 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:57,753 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:41:57,779 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:41:57,784 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:41:57,810 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:41:57,813 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:41:57,868 - preprocessing - INFO - normalize: done
+2026-05-20 15:41:57,876 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:41:57,879 - preprocessing - INFO - cleaner: done
+2026-05-20 15:41:58,094 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:41:58,110 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:41:58,205 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:58,265 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:41:58,266 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:41:58,278 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:41:58,279 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:41:58,294 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:41:58,295 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:41:58,325 - preprocessing - INFO - normalize: done
+2026-05-20 15:41:58,325 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:41:58,325 - preprocessing - INFO - cleaner: done
+2026-05-20 15:41:58,329 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:41:58,331 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:41:58,333 - preprocessing - INFO - fe: start
+2026-05-20 15:41:58,336 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:41:58,338 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:41:58,346 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:41:58,347 - preprocessing - INFO - timing: validate_schema done (0.0111s)
+2026-05-20 15:41:58,407 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:41:58,407 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:41:58,408 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:41:58,409 - preprocessing - INFO - pipeline: done
+2026-05-20 15:41:58,410 - preprocessing - INFO - timing: fit_transform done (0.0788s)
+2026-05-20 15:41:58,462 - preprocessing - INFO - cleaner: transform
+2026-05-20 15:41:58,488 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:58,529 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:58,530 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 15:41:58,540 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 15:41:58,541 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 15:41:58,550 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 15:41:58,558 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 15:41:58,578 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:41:58,579 - preprocessing - INFO - cleaner: transform done
+2026-05-20 15:41:58,579 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:41:58,580 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 15:41:58,583 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 15:41:58,584 - preprocessing - INFO - timing: validate_schema done (0.0050s)
+2026-05-20 15:41:58,647 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 15:42:05,252 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:42:05,255 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:42:05,317 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:05,439 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:05,440 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:42:05,470 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:42:05,486 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:42:05,535 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:42:05,537 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:42:05,587 - preprocessing - INFO - normalize: done
+2026-05-20 15:42:05,600 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:42:05,749 - preprocessing - INFO - cleaner: done
+2026-05-20 15:42:05,870 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:42:05,873 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:42:05,922 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:05,975 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:05,975 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:42:05,987 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:42:05,989 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:42:06,007 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:42:06,008 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:42:06,040 - preprocessing - INFO - normalize: done
+2026-05-20 15:42:06,041 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:42:06,042 - preprocessing - INFO - cleaner: done
+2026-05-20 15:42:06,048 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:42:06,048 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:42:06,050 - preprocessing - INFO - fe: start
+2026-05-20 15:42:06,051 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:06,052 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:42:06,063 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:42:06,063 - preprocessing - INFO - timing: validate_schema done (0.0123s)
+2026-05-20 15:42:06,118 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:42:06,119 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:42:06,119 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:42:06,119 - preprocessing - INFO - pipeline: done
+2026-05-20 15:42:06,120 - preprocessing - INFO - timing: fit_transform done (0.0714s)
+2026-05-20 15:42:06,175 - preprocessing - INFO - cleaner: transform
+2026-05-20 15:42:06,203 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:06,231 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:06,232 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 15:42:06,240 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 15:42:06,242 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 15:42:06,255 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 15:42:06,264 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 15:42:06,289 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:06,290 - preprocessing - INFO - cleaner: transform done
+2026-05-20 15:42:06,291 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:06,292 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 15:42:06,306 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 15:42:06,306 - preprocessing - INFO - timing: validate_schema done (0.0159s)
+2026-05-20 15:42:06,369 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 15:42:13,935 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:42:13,948 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:42:14,041 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:14,139 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:14,143 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:42:14,166 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:42:14,237 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:42:14,260 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:42:14,263 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:42:14,307 - preprocessing - INFO - normalize: done
+2026-05-20 15:42:14,314 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:42:14,317 - preprocessing - INFO - cleaner: done
+2026-05-20 15:42:14,547 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:42:14,551 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:42:14,598 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:14,651 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:14,656 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:42:14,668 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:42:14,671 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:42:14,689 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:42:14,690 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:42:14,716 - preprocessing - INFO - normalize: done
+2026-05-20 15:42:14,716 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:42:14,716 - preprocessing - INFO - cleaner: done
+2026-05-20 15:42:14,722 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:42:14,723 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:42:14,725 - preprocessing - INFO - fe: start
+2026-05-20 15:42:14,725 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:14,726 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:42:14,736 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:42:14,737 - preprocessing - INFO - timing: validate_schema done (0.0121s)
+2026-05-20 15:42:14,789 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:42:14,790 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:42:14,791 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:42:14,792 - preprocessing - INFO - pipeline: done
+2026-05-20 15:42:14,792 - preprocessing - INFO - timing: fit_transform done (0.0692s)
+2026-05-20 15:42:14,854 - preprocessing - INFO - cleaner: transform
+2026-05-20 15:42:14,880 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:14,908 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:14,909 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 15:42:14,915 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 15:42:14,916 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 15:42:14,928 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 15:42:14,939 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 15:42:14,966 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:14,966 - preprocessing - INFO - cleaner: transform done
+2026-05-20 15:42:14,967 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:14,971 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 15:42:14,977 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 15:42:14,978 - preprocessing - INFO - timing: validate_schema done (0.0102s)
+2026-05-20 15:42:15,044 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 15:42:26,184 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:42:26,185 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:42:26,232 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:26,283 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:26,283 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:42:26,291 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:42:26,293 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:42:26,305 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:42:26,306 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:42:26,337 - preprocessing - INFO - normalize: done
+2026-05-20 15:42:26,338 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:42:26,338 - preprocessing - INFO - cleaner: done
+2026-05-20 15:42:26,343 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:42:26,344 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:42:26,347 - preprocessing - INFO - fe: start
+2026-05-20 15:42:26,347 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:26,348 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:42:26,358 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:42:26,358 - preprocessing - INFO - timing: validate_schema done (0.0112s)
+2026-05-20 15:42:26,404 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:42:26,405 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:42:26,405 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:42:26,406 - preprocessing - INFO - pipeline: done
+2026-05-20 15:42:26,406 - preprocessing - INFO - timing: fit_transform done (0.0623s)
+2026-05-20 15:42:26,487 - preprocessing - INFO - cleaner: transform
+2026-05-20 15:42:26,610 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:26,640 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:26,642 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 15:42:26,648 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 15:42:26,649 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 15:42:26,666 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 15:42:26,677 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 15:42:26,705 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:26,705 - preprocessing - INFO - cleaner: transform done
+2026-05-20 15:42:26,706 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:26,709 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 15:42:26,718 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 15:42:26,719 - preprocessing - INFO - timing: validate_schema done (0.0132s)
+2026-05-20 15:42:26,795 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 15:42:34,366 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:42:34,371 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:42:34,434 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:34,499 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:34,504 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:42:34,524 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:42:34,525 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:42:34,541 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:42:34,543 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:42:34,578 - preprocessing - INFO - normalize: done
+2026-05-20 15:42:34,578 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:42:34,579 - preprocessing - INFO - cleaner: done
+2026-05-20 15:42:34,588 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:42:34,589 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:42:34,591 - preprocessing - INFO - fe: start
+2026-05-20 15:42:34,592 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:34,593 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:42:34,605 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:42:34,608 - preprocessing - INFO - timing: validate_schema done (0.0157s)
+2026-05-20 15:42:34,664 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:42:34,665 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:42:34,669 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:42:34,670 - preprocessing - INFO - pipeline: done
+2026-05-20 15:42:34,671 - preprocessing - INFO - timing: fit_transform done (0.0821s)
+2026-05-20 15:42:34,756 - preprocessing - INFO - cleaner: transform
+2026-05-20 15:42:34,789 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:34,823 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:34,823 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 15:42:34,829 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 15:42:34,831 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 15:42:34,845 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 15:42:34,854 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 15:42:34,891 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:34,891 - preprocessing - INFO - cleaner: transform done
+2026-05-20 15:42:34,892 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:34,893 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 15:42:34,896 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 15:42:34,897 - preprocessing - INFO - timing: validate_schema done (0.0049s)
+2026-05-20 15:42:34,989 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 15:42:38,377 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 15:42:38,382 - preprocessing - INFO - cleaner: starting
+2026-05-20 15:42:38,427 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:38,474 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 15:42:38,474 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 15:42:38,486 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 15:42:38,488 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 15:42:38,507 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 15:42:38,510 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 15:42:38,549 - preprocessing - INFO - normalize: done
+2026-05-20 15:42:38,549 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 15:42:38,550 - preprocessing - INFO - cleaner: done
+2026-05-20 15:42:38,555 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 15:42:38,555 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 15:42:38,558 - preprocessing - INFO - fe: start
+2026-05-20 15:42:38,558 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:38,559 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': <StringDtype(na_value=nan)>, 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 15:42:38,572 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 15:42:38,573 - preprocessing - INFO - timing: validate_schema done (0.0148s)
+2026-05-20 15:42:38,625 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 15:42:38,626 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 15:42:38,626 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 15:42:38,627 - preprocessing - INFO - pipeline: done
+2026-05-20 15:42:38,627 - preprocessing - INFO - timing: fit_transform done (0.0721s)
+2026-05-20 15:42:38,693 - preprocessing - INFO - cleaner: transform
+2026-05-20 15:42:38,720 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:38,748 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:38,749 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 15:42:38,757 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 15:42:38,758 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 15:42:38,772 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 15:42:38,777 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 15:42:38,799 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 15:42:38,800 - preprocessing - INFO - cleaner: transform done
+2026-05-20 15:42:38,800 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 15:42:38,801 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 15:42:38,806 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 15:42:38,807 - preprocessing - INFO - timing: validate_schema done (0.0067s)
+2026-05-20 15:42:38,860 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 16:10:21,238 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 16:10:21,239 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 16:13:18,214 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 16:13:18,216 - preprocessing - INFO - cleaner: starting
+2026-05-20 16:13:18,322 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:18,410 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:18,424 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 16:13:18,440 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 16:13:18,443 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 16:13:18,524 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 16:13:18,681 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 16:13:18,970 - preprocessing - INFO - normalize: done
+2026-05-20 16:13:19,050 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 16:13:19,075 - preprocessing - INFO - cleaner: done
+2026-05-20 16:13:19,150 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 16:13:19,190 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 16:13:19,222 - preprocessing - INFO - fe: start
+2026-05-20 16:13:19,224 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:13:19,227 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': dtype('O'), 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 16:13:19,487 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 16:13:19,525 - preprocessing - INFO - timing: validate_schema done (0.3014s)
+2026-05-20 16:13:19,609 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 16:13:19,609 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 16:13:19,610 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 16:13:19,614 - preprocessing - INFO - pipeline: done
+2026-05-20 16:13:19,614 - preprocessing - INFO - timing: fit_transform done (0.4242s)
+2026-05-20 16:13:35,012 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 16:13:35,014 - preprocessing - INFO - cleaner: starting
+2026-05-20 16:13:35,058 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:35,177 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:35,209 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 16:13:35,251 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 16:13:35,254 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 16:13:35,273 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 16:13:35,274 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 16:13:35,293 - preprocessing - INFO - normalize: done
+2026-05-20 16:13:35,293 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 16:13:35,293 - preprocessing - INFO - cleaner: done
+2026-05-20 16:13:35,298 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 16:13:35,298 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 16:13:35,300 - preprocessing - INFO - fe: start
+2026-05-20 16:13:35,301 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:13:35,301 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': dtype('O'), 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 16:13:35,306 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 16:13:35,307 - preprocessing - INFO - timing: validate_schema done (0.0059s)
+2026-05-20 16:13:35,332 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 16:13:35,332 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 16:13:35,333 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 16:13:35,333 - preprocessing - INFO - pipeline: done
+2026-05-20 16:13:35,334 - preprocessing - INFO - timing: fit_transform done (0.0353s)
+2026-05-20 16:13:35,375 - preprocessing - INFO - cleaner: transform
+2026-05-20 16:13:35,399 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:13:35,418 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:13:35,418 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 16:13:35,423 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 16:13:35,424 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 16:13:35,431 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 16:13:35,435 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 16:13:35,451 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:13:35,452 - preprocessing - INFO - cleaner: transform done
+2026-05-20 16:13:35,452 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:13:35,453 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 16:13:35,456 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 16:13:35,456 - preprocessing - INFO - timing: validate_schema done (0.0041s)
+2026-05-20 16:13:35,495 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 16:13:44,453 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 16:13:44,454 - preprocessing - INFO - cleaner: starting
+2026-05-20 16:13:44,491 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:44,594 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:44,598 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 16:13:44,619 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 16:13:44,626 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 16:13:44,669 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 16:13:44,673 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 16:13:44,744 - preprocessing - INFO - normalize: done
+2026-05-20 16:13:44,756 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 16:13:44,757 - preprocessing - INFO - cleaner: done
+2026-05-20 16:13:45,009 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 16:13:45,011 - preprocessing - INFO - cleaner: starting
+2026-05-20 16:13:45,042 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:45,088 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:45,089 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 16:13:45,098 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 16:13:45,100 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 16:13:45,115 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 16:13:45,116 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 16:13:45,138 - preprocessing - INFO - normalize: done
+2026-05-20 16:13:45,138 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 16:13:45,139 - preprocessing - INFO - cleaner: done
+2026-05-20 16:13:45,143 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 16:13:45,144 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 16:13:45,146 - preprocessing - INFO - fe: start
+2026-05-20 16:13:45,146 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:13:45,147 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': dtype('O'), 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 16:13:45,152 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 16:13:45,152 - preprocessing - INFO - timing: validate_schema done (0.0061s)
+2026-05-20 16:13:45,181 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 16:13:45,181 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 16:13:45,181 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 16:13:45,182 - preprocessing - INFO - pipeline: done
+2026-05-20 16:13:45,182 - preprocessing - INFO - timing: fit_transform done (0.0383s)
+2026-05-20 16:13:45,218 - preprocessing - INFO - cleaner: transform
+2026-05-20 16:13:45,235 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:13:45,261 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:13:45,261 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 16:13:45,267 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 16:13:45,268 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 16:13:45,279 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 16:13:45,284 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 16:13:45,307 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:13:45,311 - preprocessing - INFO - cleaner: transform done
+2026-05-20 16:13:45,312 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:13:45,313 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 16:13:45,316 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 16:13:45,317 - preprocessing - INFO - timing: validate_schema done (0.0052s)
+2026-05-20 16:13:45,371 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 16:13:55,706 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 16:13:55,707 - preprocessing - INFO - cleaner: starting
+2026-05-20 16:13:55,750 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:55,852 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:55,854 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 16:13:55,881 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 16:13:55,891 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 16:13:55,918 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 16:13:55,952 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 16:13:56,011 - preprocessing - INFO - normalize: done
+2026-05-20 16:13:56,013 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 16:13:56,017 - preprocessing - INFO - cleaner: done
+2026-05-20 16:13:56,323 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 16:13:56,324 - preprocessing - INFO - cleaner: starting
+2026-05-20 16:13:56,356 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:56,399 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:13:56,399 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 16:13:56,406 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 16:13:56,407 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 16:13:56,422 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 16:13:56,424 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 16:13:56,442 - preprocessing - INFO - normalize: done
+2026-05-20 16:13:56,442 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 16:13:56,444 - preprocessing - INFO - cleaner: done
+2026-05-20 16:13:56,448 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 16:13:56,449 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 16:13:56,451 - preprocessing - INFO - fe: start
+2026-05-20 16:13:56,452 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:13:56,452 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': dtype('O'), 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 16:13:56,457 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 16:13:56,458 - preprocessing - INFO - timing: validate_schema done (0.0065s)
+2026-05-20 16:13:56,487 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 16:13:56,487 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 16:13:56,488 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 16:13:56,488 - preprocessing - INFO - pipeline: done
+2026-05-20 16:13:56,488 - preprocessing - INFO - timing: fit_transform done (0.0388s)
+2026-05-20 16:13:56,521 - preprocessing - INFO - cleaner: transform
+2026-05-20 16:13:56,544 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:13:56,562 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:13:56,562 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 16:13:56,566 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 16:13:56,567 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 16:13:56,574 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 16:13:56,580 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 16:13:56,598 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:13:56,598 - preprocessing - INFO - cleaner: transform done
+2026-05-20 16:13:56,599 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:13:56,600 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 16:13:56,603 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 16:13:56,603 - preprocessing - INFO - timing: validate_schema done (0.0040s)
+2026-05-20 16:13:56,651 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 16:14:07,076 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 16:14:07,078 - preprocessing - INFO - cleaner: starting
+2026-05-20 16:14:07,124 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:14:07,204 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:14:07,204 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 16:14:07,224 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 16:14:07,225 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 16:14:07,252 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 16:14:07,255 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 16:14:07,297 - preprocessing - INFO - normalize: done
+2026-05-20 16:14:07,301 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 16:14:07,303 - preprocessing - INFO - cleaner: done
+2026-05-20 16:14:07,618 - preprocessing - INFO - cleaner: init impute=mean thr=3.0
+2026-05-20 16:14:07,619 - preprocessing - INFO - cleaner: starting
+2026-05-20 16:14:07,663 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:14:07,694 - preprocessing - INFO - cleaner: sanitized 10 cols
+2026-05-20 16:14:07,694 - preprocessing - INFO - missing: 0.00% total, shape=(680, 11)
+2026-05-20 16:14:07,708 - preprocessing - INFO - missing handled (mean): shape=(680, 11)
+2026-05-20 16:14:07,709 - preprocessing - INFO - outliers: z>3.0, shape=(680, 11)
+2026-05-20 16:14:07,722 - preprocessing - INFO - outliers removed: 1.91%, shape now=(667, 11)
+2026-05-20 16:14:07,723 - preprocessing - INFO - normalize: shape=(667, 11), n_feat=8
+2026-05-20 16:14:07,739 - preprocessing - INFO - normalize: done
+2026-05-20 16:14:07,739 - preprocessing - INFO - normalize: shape=(667, 11)
+2026-05-20 16:14:07,740 - preprocessing - INFO - cleaner: done
+2026-05-20 16:14:07,742 - preprocessing - INFO - FeatureEngineer initialized: cycle_win=10, volt_win=5
+2026-05-20 16:14:07,743 - preprocessing - INFO - timing: fit_transform start
+2026-05-20 16:14:07,744 - preprocessing - INFO - fe: start
+2026-05-20 16:14:07,745 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:14:07,746 - preprocessing - INFO - Schema validated: shape=(667, 11), columns=['battery_id', 'cycle', 'chI', 'chV', 'chT', 'disI', 'disV', 'disT', 'BCt', 'SOH', 'RUL'], dtypes={'battery_id': dtype('O'), 'cycle': dtype('float64'), 'chI': dtype('float64'), 'chV': dtype('float64'), 'chT': dtype('float64'), 'disI': dtype('float64'), 'disV': dtype('float64'), 'disT': dtype('float64'), 'BCt': dtype('float64'), 'SOH': dtype('float64'), 'RUL': dtype('int64')}
+2026-05-20 16:14:07,753 - preprocessing - WARNING - Optional columns missing: ['voltage', 'current', 'temperature', 'capacity']. Some features skipped.
+2026-05-20 16:14:07,753 - preprocessing - INFO - timing: validate_schema done (0.0078s)
+2026-05-20 16:14:07,787 - preprocessing - INFO - Generated/normalized 5 features
+2026-05-20 16:14:07,787 - preprocessing - INFO - Generated 5 normalized features
+2026-05-20 16:14:07,788 - preprocessing - INFO - Shape: (667, 11) -> (667, 16)
+2026-05-20 16:14:07,788 - preprocessing - INFO - pipeline: done
+2026-05-20 16:14:07,788 - preprocessing - INFO - timing: fit_transform done (0.0455s)
+2026-05-20 16:14:07,817 - preprocessing - INFO - cleaner: transform
+2026-05-20 16:14:07,836 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:14:07,863 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:14:07,863 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 16:14:07,872 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 16:14:07,873 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 16:14:07,882 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 16:14:07,889 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 16:14:07,910 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:14:07,911 - preprocessing - INFO - cleaner: transform done
+2026-05-20 16:14:07,911 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:14:07,913 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 16:14:07,921 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 16:14:07,921 - preprocessing - INFO - timing: validate_schema done (0.0098s)
+2026-05-20 16:14:07,958 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 16:15:22,189 - preprocessing - INFO - cleaner: transform
+2026-05-20 16:15:22,208 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:15:22,221 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:15:22,221 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 16:15:22,227 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 16:15:22,228 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 16:15:22,237 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 16:15:22,242 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 16:15:22,255 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:15:22,256 - preprocessing - INFO - cleaner: transform done
+2026-05-20 16:15:22,256 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:15:22,257 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 16:15:22,260 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 16:15:22,260 - preprocessing - INFO - timing: validate_schema done (0.0043s)
+2026-05-20 16:15:22,293 - preprocessing - INFO - Generated/normalized 12 features
+2026-05-20 16:16:33,819 - preprocessing - INFO - cleaner: transform
+2026-05-20 16:16:33,839 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:16:33,852 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:16:33,853 - preprocessing - INFO - missing: 0.00% total, shape=(1, 4)
+2026-05-20 16:16:33,857 - preprocessing - INFO - missing handled (mean): shape=(1, 4)
+2026-05-20 16:16:33,858 - preprocessing - INFO - outliers: z>3.0, shape=(1, 4)
+2026-05-20 16:16:33,865 - preprocessing - INFO - outliers removed: 0.00%, shape now=(1, 4)
+2026-05-20 16:16:33,869 - preprocessing - INFO - normalize: applied to 4 cols
+2026-05-20 16:16:33,883 - preprocessing - INFO - cleaner: sanitized 4 cols
+2026-05-20 16:16:33,884 - preprocessing - INFO - cleaner: transform done
+2026-05-20 16:16:33,884 - preprocessing - INFO - timing: validate_schema start
+2026-05-20 16:16:33,885 - preprocessing - INFO - Schema validated: shape=(1, 4), columns=['cycle', 'voltage', 'temperature', 'BCt'], dtypes={'cycle': dtype('float64'), 'voltage': dtype('float64'), 'temperature': dtype('float64'), 'BCt': dtype('float64')}
+2026-05-20 16:16:33,888 - preprocessing - WARNING - Optional columns missing: ['current', 'capacity', 'RUL']. Some features skipped.
+2026-05-20 16:16:33,888 - preprocessing - INFO - timing: validate_schema done (0.0040s)
+2026-05-20 16:16:33,923 - preprocessing - INFO - Generated/normalized 12 features
